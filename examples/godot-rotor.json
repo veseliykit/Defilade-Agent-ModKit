@@ -1,0 +1,35 @@
+{
+  "required": [
+    "Stand",
+    "Rotor",
+    "Stop"
+  ],
+  "fixed": [
+    "Stand",
+    "Stop"
+  ],
+  "moving": [
+    "Rotor"
+  ],
+  "targets": [
+    "Rotor"
+  ],
+  "parents": {
+    "Rotor": "Stand"
+  },
+  "mounts": [
+    {
+      "object": "Rotor",
+      "base": "Stand",
+      "offset": [
+        0,
+        0.5,
+        0
+      ],
+      "tolerance": 0.001
+    }
+  ],
+  "loop": true,
+  "samples": 9,
+  "clip_count": 1
+}

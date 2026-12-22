@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "exit",
+    "status"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "exit": {
+      "enum": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "status": {
+      "enum": [
+        "passed",
+        "warning",
+        "failed",
+        "skipped",
+        "inconclusive"
+      ]
+    },
+    "metrics": {
+      "type": "object"
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "issues": {
+      "type": "array",
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "code"
+        ]
+      }
+    }
+  }
+}

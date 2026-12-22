@@ -1,0 +1,225 @@
+{
+  "same_archive": true,
+  "unchanged_original_files": 104,
+  "runs": [
+    {
+      "version": "0.7.1",
+      "steps": [
+        {
+          "command": "review run",
+          "ms": 3091.1,
+          "exit": 0,
+          "issues": 4,
+          "checks": 0,
+          "cached": 0
+        },
+        {
+          "command": "source",
+          "ms": 40.3,
+          "exit": 0
+        },
+        {
+          "command": "source",
+          "ms": 43.6,
+          "exit": 0
+        },
+        {
+          "command": "patch",
+          "ms": 43.7,
+          "exit": 0
+        },
+        {
+          "command": "review run",
+          "ms": 1414.1,
+          "exit": 1,
+          "issues": 6,
+          "checks": 0,
+          "cached": 0
+        },
+        {
+          "command": "patch",
+          "ms": 43.8,
+          "exit": 0
+        },
+        {
+          "command": "review run",
+          "ms": 1448.1,
+          "exit": 0,
+          "issues": 4,
+          "checks": 0,
+          "cached": 0
+        },
+        {
+          "command": "godot validate",
+          "ms": 38889.1,
+          "exit": 0,
+          "issues": 1,
+          "checks": 5,
+          "cached": 0
+        },
+        {
+          "command": "build",
+          "ms": 7301.6,
+          "exit": 0,
+          "issues": 4,
+          "checks": 0,
+          "cached": 0
+        },
+        {
+          "command": "verify",
+          "ms": 3128,
+          "exit": 0,
+          "issues": 0,
+          "checks": 0,
+          "cached": 0
+        }
+      ],
+      "elapsed_ms": 55443.4,
+      "visible": {
+        "by_kind": {
+          "assistant": 54,
+          "command": 289,
+          "feedback": 33,
+          "final": 56,
+          "instructions": 39,
+          "patch": 257,
+          "request": 64,
+          "source": 98,
+          "tool": 2480
+        },
+        "events": 25,
+        "visible_o200k_base": 3370
+      },
+      "review_issues": [
+        [
+          "glb.khronos",
+          "glb.khronos",
+          "glb.khronos",
+          "glb.khronos"
+        ],
+        [
+          "glb.khronos",
+          "glb.khronos",
+          "glb.khronos",
+          "glb.khronos",
+          "object.parent",
+          "object.required"
+        ],
+        [
+          "glb.khronos",
+          "glb.khronos",
+          "glb.khronos",
+          "glb.khronos"
+        ]
+      ],
+      "tool_tokens": 2480
+    },
+    {
+      "version": "0.8.0",
+      "steps": [
+        {
+          "command": "review run",
+          "ms": 3303.5,
+          "exit": 0,
+          "issues": 4,
+          "checks": 0,
+          "cached": 0
+        },
+        {
+          "command": "source",
+          "ms": 49.7,
+          "exit": 0
+        },
+        {
+          "command": "patch",
+          "ms": 45.9,
+          "exit": 0
+        },
+        {
+          "command": "review run",
+          "ms": 1601.5,
+          "exit": 1,
+          "issues": 6,
+          "checks": 0,
+          "cached": 3
+        },
+        {
+          "command": "patch",
+          "ms": 44.5,
+          "exit": 0
+        },
+        {
+          "command": "review run",
+          "ms": 1588.3,
+          "exit": 0,
+          "issues": 4,
+          "checks": 0,
+          "cached": 3
+        },
+        {
+          "command": "godot validate",
+          "ms": 39055.2,
+          "exit": 0,
+          "issues": 1,
+          "checks": 5,
+          "cached": 0
+        },
+        {
+          "command": "build",
+          "ms": 7307.5,
+          "exit": 0,
+          "issues": 4,
+          "checks": 0,
+          "cached": 0
+        },
+        {
+          "command": "verify",
+          "ms": 3247.7,
+          "exit": 0,
+          "issues": 0,
+          "checks": 0,
+          "cached": 0
+        }
+      ],
+      "elapsed_ms": 56243.8,
+      "visible": {
+        "by_kind": {
+          "assistant": 54,
+          "command": 171,
+          "feedback": 33,
+          "final": 56,
+          "instructions": 39,
+          "patch": 257,
+          "request": 64,
+          "source": 72,
+          "tool": 826
+        },
+        "events": 23,
+        "visible_o200k_base": 1572
+      },
+      "review_issues": [
+        [
+          "glb.khronos",
+          "glb.khronos",
+          "glb.khronos",
+          "glb.khronos"
+        ],
+        [
+          "glb.khronos",
+          "glb.khronos",
+          "glb.khronos",
+          "glb.khronos",
+          "object.parent",
+          "object.required"
+        ],
+        [
+          "glb.khronos",
+          "glb.khronos",
+          "glb.khronos",
+          "glb.khronos"
+        ]
+      ],
+      "tool_tokens": 826
+    }
+  ]
+}

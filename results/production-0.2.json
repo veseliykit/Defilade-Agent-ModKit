@@ -1,0 +1,231 @@
+{
+  "trials": 5,
+  "platform": "Windows",
+  "python": "3.13.13",
+  "validator": "2.0.0-dev.3.10",
+  "source_files": 104,
+  "source_bytes": 545881227,
+  "scripts": 16,
+  "source_unchanged": true,
+  "logs_unchanged": true,
+  "initial": {
+    "affected": 0,
+    "bytes_hashed": 288054373,
+    "changed": 101,
+    "classes": 2,
+    "dry_run": false,
+    "edges": 43,
+    "files": 101,
+    "functions": 285,
+    "glbs": 12,
+    "indexed": 101,
+    "processed": 12,
+    "reused": 0,
+    "unchanged": 0
+  },
+  "model_states": {
+    "passed": 8,
+    "warning": 4
+  },
+  "warnings": 8,
+  "same_per_model_results": true,
+  "excerpt_matches": true,
+  "diagnosis": {
+    "cleared": 0,
+    "current_bytes": 26890,
+    "errors": 0,
+    "existing": 1,
+    "groups": 2,
+    "indexed_groups": 0,
+    "log_bytes": 47099,
+    "new": 1,
+    "occurrences": 5
+  },
+  "wall_ms": {
+    "initial": [
+      3378.252
+    ],
+    "old_individual": [
+      2571.822,
+      2587.557,
+      2561.179,
+      2543.485,
+      2675.242
+    ],
+    "full": [
+      3374.341,
+      3374.752,
+      3317.603,
+      3332.022,
+      3454.559
+    ],
+    "cached": [
+      818.475,
+      824.208,
+      793.402,
+      850.188,
+      805.463
+    ],
+    "cached_stat": [
+      168.351,
+      166.049,
+      178.854,
+      168.086,
+      174.987
+    ],
+    "index_full": [
+      1680.685,
+      1666.935,
+      1691.862,
+      1692.471,
+      1696.984
+    ],
+    "index_cached": [
+      121.334,
+      118.85,
+      115.618,
+      118.863,
+      117.307
+    ],
+    "script_read": [
+      40.838,
+      40.113,
+      42.16,
+      43.401,
+      37.831
+    ],
+    "function": [
+      112.328,
+      110.012,
+      115.048,
+      111.121,
+      110.236
+    ],
+    "logs_read": [
+      41.838,
+      41.317,
+      40.5,
+      38.389,
+      40.391
+    ],
+    "diagnose": [
+      165.667,
+      144.553,
+      144.133,
+      146.472,
+      149.683
+    ]
+  },
+  "median_ms": {
+    "initial": 3378.252,
+    "old_individual": 2571.822,
+    "full": 3374.341,
+    "cached": 818.475,
+    "cached_stat": 168.351,
+    "index_full": 1691.862,
+    "index_cached": 118.85,
+    "script_read": 40.838,
+    "function": 111.121,
+    "logs_read": 40.5,
+    "diagnose": 146.472
+  },
+  "volume": {
+    "initial": {
+      "bytes": 1349,
+      "o200k_base": 419
+    },
+    "old_individual": {
+      "bytes": 4618,
+      "o200k_base": 1465
+    },
+    "full": {
+      "bytes": 1347,
+      "o200k_base": 419
+    },
+    "cached": {
+      "bytes": 1347,
+      "o200k_base": 419
+    },
+    "cached_stat": {
+      "bytes": 1339,
+      "o200k_base": 417
+    },
+    "index_full": {
+      "bytes": 302,
+      "o200k_base": 96
+    },
+    "index_cached": {
+      "bytes": 294,
+      "o200k_base": 94
+    },
+    "script_read": {
+      "bytes": 10293,
+      "o200k_base": 3219
+    },
+    "function": {
+      "bytes": 880,
+      "o200k_base": 308
+    },
+    "logs_read": {
+      "bytes": 47099,
+      "o200k_base": 17235
+    },
+    "diagnose": {
+      "bytes": 948,
+      "o200k_base": 244
+    },
+    "excerpt_only": {
+      "bytes": 597,
+      "o200k_base": 205
+    },
+    "warnings_only": {
+      "bytes": 524,
+      "o200k_base": 108
+    }
+  },
+  "metrics": {
+    "argv_bytes": 3554,
+    "cache_hits": 120,
+    "calls": 36,
+    "checked": 72,
+    "codex_tokens": null,
+    "commands": {
+      "context function": 5,
+      "diagnose": 5,
+      "index": 26
+    },
+    "enabled": true,
+    "errors": 0,
+    "groups": 10,
+    "hashed_bytes": 3785476923,
+    "index_hits": 1455,
+    "invalid_records": 0,
+    "issues": 74,
+    "log_bytes": 235495,
+    "median_ms": 67.286,
+    "occurrences": 25,
+    "repeated_checks": 24,
+    "repeated_requests": 28,
+    "statuses": {
+      "passed": 15,
+      "warning": 21
+    },
+    "stdout_bytes": 33634,
+    "stdout_o200k_base": null,
+    "tokenization_ms": 0,
+    "tokenized_calls": 0,
+    "total_ms": 31853.849
+  },
+  "time_reduction_pct": {
+    "old_individual_to_full": -31.2,
+    "old_individual_to_cached": 68.18,
+    "full_to_cached": 75.74,
+    "full_to_cached_stat": 95.01,
+    "index_full_to_index_cached": 92.98
+  },
+  "context_reduction_pct": {
+    "script_read_to_function": 90.43,
+    "logs_read_to_diagnose": 98.58,
+    "old_individual_to_cached": 71.4
+  }
+}

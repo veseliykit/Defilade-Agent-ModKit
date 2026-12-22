@@ -1,0 +1,39 @@
+test_absence_inconclusive (test_modkit.CLI.test_absence_inconclusive) ... ok
+test_allowed_contact (test_modkit.CLI.test_allowed_contact) ... ok
+test_assembly (test_modkit.CLI.test_assembly) ... ok
+test_bad_asset_blocks_release (test_modkit.CLI.test_bad_asset_blocks_release) ... ok
+test_bad_manifest (test_modkit.CLI.test_bad_manifest) ... ok
+test_blend_export (test_modkit.CLI.test_blend_export) ... ok
+test_budget_and_structure (test_modkit.CLI.test_budget_and_structure) ... ok
+test_determinism (test_modkit.CLI.test_determinism) ... ok
+test_duplicate_take (test_modkit.CLI.test_duplicate_take) ... ok
+test_empty_files_block_release (test_modkit.CLI.test_empty_files_block_release) ... ok
+test_incremental (test_modkit.CLI.test_incremental) ... ok
+test_init (test_modkit.CLI.test_init) ... ok
+test_invalid_audio (test_modkit.CLI.test_invalid_audio) ... ok
+test_known_collision (test_modkit.CLI.test_known_collision) ... ok
+test_metadata (test_modkit.CLI.test_metadata) ... ok
+test_missing_dependency (test_modkit.CLI.test_missing_dependency) ... ok
+test_missing_edge (test_modkit.CLI.test_missing_edge) ... ok
+test_missing_object (test_modkit.CLI.test_missing_object) ... ok
+test_missing_take (test_modkit.CLI.test_missing_take) ... ok
+test_missing_texture (test_modkit.CLI.test_missing_texture) ... ok
+test_missing_uv (test_modkit.CLI.test_missing_uv) ... ok
+test_motion_and_loop (test_modkit.CLI.test_motion_and_loop) ... ok
+test_prepare_animated (test_modkit.CLI.test_prepare_animated) ... ok
+test_seating_and_mount (test_modkit.CLI.test_seating_and_mount) ... ok
+test_silence_blocks_bank (test_modkit.CLI.test_silence_blocks_bank) ... ok
+test_stale_source (test_modkit.CLI.test_stale_source) ... ok
+test_static_inspection_and_missing_motion (test_modkit.CLI.test_static_inspection_and_missing_motion) ... ok
+test_timing_and_name (test_modkit.CLI.test_timing_and_name) ... ok
+test_unknown_profile_rule (test_modkit.CLI.test_unknown_profile_rule) ... ok
+test_unsafe_path_and_extra (test_modkit.CLI.test_unsafe_path_and_extra) ... ok
+test_usage_and_inspect (test_modkit.CLI.test_usage_and_inspect) ... ok
+test_valid (test_modkit.CLI.test_valid) ... ok
+test_wheel (test_modkit.CLI.test_wheel) ... ok
+test_wrong_target (test_modkit.CLI.test_wrong_target) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 15.162s
+
+OK

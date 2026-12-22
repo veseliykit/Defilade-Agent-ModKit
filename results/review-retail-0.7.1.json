@@ -1,0 +1,83 @@
+{
+  "jobs": 4,
+  "pairs_per_mode": 4,
+  "matched": true,
+  "results": {
+    "with_metrics": {
+      "individual": [
+        1755.89,
+        1742.35,
+        1752.43,
+        1742.86
+      ],
+      "review": [
+        616.65,
+        620.86,
+        621.85,
+        617.1
+      ],
+      "medians": [
+        1747.64,
+        618.98
+      ],
+      "reduction_pct": 64.6
+    },
+    "without_metrics": {
+      "individual": [
+        669.81,
+        665.87,
+        668.57,
+        665.48
+      ],
+      "review": [
+        353.3,
+        352.72,
+        354.34,
+        354.0
+      ],
+      "medians": [
+        667.22,
+        353.65
+      ],
+      "reduction_pct": 47.0
+    },
+    "stdout_o200k_base": {
+      "individual": [
+        619,
+        619,
+        619,
+        619
+      ],
+      "review": [
+        78,
+        78,
+        78,
+        78
+      ],
+      "medians": [
+        619.0,
+        78.0
+      ],
+      "reduction_pct": 87.4
+    },
+    "stdout_bytes": {
+      "individual": [
+        1951,
+        1951,
+        1951,
+        1951
+      ],
+      "review": [
+        261,
+        261,
+        261,
+        261
+      ],
+      "medians": [
+        1951.0,
+        261.0
+      ],
+      "reduction_pct": 86.6
+    }
+  }
+}

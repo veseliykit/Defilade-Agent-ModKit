@@ -1,0 +1,132 @@
+{
+  "models": 12,
+  "triangles": 474728,
+  "source_files": 104,
+  "verified_unchanged": true,
+  "matched_measurements": true,
+  "blender": "5.3.1",
+  "trials": {
+    "individual": [
+      {
+        "wall_ms": 13947.666,
+        "commands": 12,
+        "launches": 12,
+        "stdout_bytes": 7119,
+        "o200k_base": 2534,
+        "tokenization_ms": 3245.048
+      },
+      {
+        "wall_ms": 14015.383,
+        "commands": 12,
+        "launches": 12,
+        "stdout_bytes": 7117,
+        "o200k_base": 2534,
+        "tokenization_ms": 3207.498
+      },
+      {
+        "wall_ms": 13715.137,
+        "commands": 12,
+        "launches": 12,
+        "stdout_bytes": 7116,
+        "o200k_base": 2534,
+        "tokenization_ms": 3189.701
+      }
+    ],
+    "batch": [
+      {
+        "wall_ms": 4552.636,
+        "commands": 1,
+        "launches": 1,
+        "stdout_bytes": 717,
+        "o200k_base": 267,
+        "tokenization_ms": 271.341
+      },
+      {
+        "wall_ms": 4545.042,
+        "commands": 1,
+        "launches": 1,
+        "stdout_bytes": 717,
+        "o200k_base": 267,
+        "tokenization_ms": 266.709
+      },
+      {
+        "wall_ms": 4493.358,
+        "commands": 1,
+        "launches": 1,
+        "stdout_bytes": 717,
+        "o200k_base": 267,
+        "tokenization_ms": 263.915
+      }
+    ],
+    "cached": [
+      {
+        "wall_ms": 986.178,
+        "commands": 1,
+        "launches": 0,
+        "stdout_bytes": 722,
+        "o200k_base": 268,
+        "tokenization_ms": 264.606
+      },
+      {
+        "wall_ms": 984.842,
+        "commands": 1,
+        "launches": 0,
+        "stdout_bytes": 722,
+        "o200k_base": 268,
+        "tokenization_ms": 266.146
+      },
+      {
+        "wall_ms": 981.522,
+        "commands": 1,
+        "launches": 0,
+        "stdout_bytes": 722,
+        "o200k_base": 268,
+        "tokenization_ms": 263.353
+      }
+    ]
+  },
+  "median_ms": {
+    "individual": 13947.666,
+    "batch": 4545.042,
+    "cached": 984.842
+  },
+  "time_reduction_pct": {
+    "batch": 67.41,
+    "cached": 92.94
+  },
+  "totals": {
+    "argv_bytes": 5274,
+    "blender_runs": 39,
+    "cache_hits": 36,
+    "cached_work_ms": 7771.892,
+    "calls": 42,
+    "checked": 72,
+    "codex_tokens": null,
+    "commands": {
+      "blender batch": 6,
+      "blender inspect": 36
+    },
+    "enabled": true,
+    "errors": 0,
+    "groups": 0,
+    "hashed_bytes": 0,
+    "index_hits": 0,
+    "invalid_records": 0,
+    "issues": 0,
+    "log_bytes": 0,
+    "median_ms": 810.929,
+    "occurrences": 0,
+    "rendered_views": 0,
+    "repeated_checks": 0,
+    "repeated_requests": 28,
+    "statuses": {
+      "passed": 42
+    },
+    "stdout_bytes": 25669,
+    "stdout_o200k_base": 9207,
+    "task_filtered": true,
+    "tokenization_ms": 11238.317,
+    "tokenized_calls": 42,
+    "total_ms": 43361.936
+  }
+}

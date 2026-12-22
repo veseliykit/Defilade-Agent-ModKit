@@ -1,0 +1,54 @@
+{
+  "game": "0.1.261",
+  "identifiers": 8,
+  "trials": [
+    {
+      "single": {
+        "wall_ms": 3137.93,
+        "stdout_bytes": 2605,
+        "calls": 8,
+        "stdout_o200k_base": 788
+      },
+      "group": {
+        "wall_ms": 387.12,
+        "stdout_bytes": 1044,
+        "calls": 1,
+        "stdout_o200k_base": 284
+      }
+    },
+    {
+      "group": {
+        "wall_ms": 406.14,
+        "stdout_bytes": 1044,
+        "calls": 1,
+        "stdout_o200k_base": 284
+      },
+      "single": {
+        "wall_ms": 3156.74,
+        "stdout_bytes": 2605,
+        "calls": 8,
+        "stdout_o200k_base": 788
+      }
+    }
+  ],
+  "medians": {
+    "single": {
+      "wall_ms": 3147.335,
+      "stdout_bytes": 2605.0,
+      "calls": 8.0,
+      "stdout_o200k_base": 788.0
+    },
+    "group": {
+      "wall_ms": 396.63,
+      "stdout_bytes": 1044.0,
+      "calls": 1.0,
+      "stdout_o200k_base": 284.0
+    }
+  },
+  "savings_percent": {
+    "wall_ms": 87.4,
+    "stdout_o200k_base": 63.96
+  },
+  "equivalent": true,
+  "codex_tokens": null
+}

@@ -1,0 +1,8 @@
+{
+  "checks": {
+    "geometry": ["asset", "validate", "static.glb"],
+    "instances": ["optimize", "audit", "static.glb", "--copies", "10"],
+    "articulated": ["asset", "validate", "contact.glb"],
+    "parts": ["optimize", "audit", "contact.glb"]
+  }
+}

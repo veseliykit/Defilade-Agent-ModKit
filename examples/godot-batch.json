@@ -1,0 +1,15 @@
+{
+  "jobs": [
+    {
+      "source": "mods/lab_unit/table.glb",
+      "profile": "godot-rotor.json"
+    },
+    {
+      "source": "static.glb",
+      "profile": {
+        "clip_count": 0,
+        "materials": true
+      }
+    }
+  ]
+}

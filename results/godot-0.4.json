@@ -1,0 +1,80 @@
+{
+  "models": 3,
+  "source_files": 104,
+  "source_bytes": 545881227,
+  "source_unchanged": true,
+  "per_asset_evidence_equal": true,
+  "alternating_trials": [
+    {
+      "individual": {
+        "wall_ms": 99548.58,
+        "game_runs": 3,
+        "game_ms": 97110.77,
+        "stdout_bytes": 2695,
+        "stdout_o200k_base": 834,
+        "tokenization_ms": 902.592,
+        "godot_samples": 27
+      },
+      "batch": {
+        "wall_ms": 36485.32,
+        "game_runs": 1,
+        "game_ms": 34979.04,
+        "stdout_bytes": 812,
+        "stdout_o200k_base": 246,
+        "tokenization_ms": 308.668,
+        "godot_samples": 27
+      }
+    },
+    {
+      "batch": {
+        "wall_ms": 37477.45,
+        "game_runs": 1,
+        "game_ms": 35961.15,
+        "stdout_bytes": 812,
+        "stdout_o200k_base": 246,
+        "tokenization_ms": 306.506,
+        "godot_samples": 27
+      },
+      "individual": {
+        "wall_ms": 102693.6,
+        "game_runs": 3,
+        "game_ms": 100203.89,
+        "stdout_bytes": 2697,
+        "stdout_o200k_base": 834,
+        "tokenization_ms": 933.955,
+        "godot_samples": 27
+      }
+    }
+  ],
+  "medians": {
+    "individual": {
+      "wall_ms": 101121.09,
+      "game_runs": 3.0,
+      "game_ms": 98657.33,
+      "stdout_bytes": 2696.0,
+      "stdout_o200k_base": 834.0,
+      "tokenization_ms": 918.274,
+      "godot_samples": 27.0
+    },
+    "batch": {
+      "wall_ms": 36981.385,
+      "game_runs": 1.0,
+      "game_ms": 35470.095,
+      "stdout_bytes": 812.0,
+      "stdout_o200k_base": 246.0,
+      "tokenization_ms": 307.587,
+      "godot_samples": 27.0
+    }
+  },
+  "saved_percent": {
+    "wall_ms": 63.43,
+    "stdout_bytes": 69.88,
+    "stdout_o200k_base": 70.5
+  },
+  "game": "0.1.256",
+  "engine": "4.7.1-stable (defilade_mt7z)",
+  "shutdown_messages": [
+    "ERROR: 1446 resources still in use at exit (run with --verbose for details)."
+  ],
+  "codex_tokens": null
+}

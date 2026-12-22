@@ -1,0 +1,252 @@
+[
+  [
+    {
+      "command": "asset prepare static.glb --profile bake.json",
+      "milliseconds": 1306.12,
+      "stdout_bytes": 623,
+      "metrics": {
+        "clips": 1,
+        "fixed": 2,
+        "images": 0,
+        "interval": [
+          0.0,
+          30.0
+        ],
+        "khronos": "passed",
+        "limits": "Sampled poses only. BVH surface overlap and vertex distances can miss contacts.",
+        "loop_gap": 0.0,
+        "materials": 3,
+        "moving": 1,
+        "nodes": 3,
+        "period_m": null,
+        "primitives": 3,
+        "samples": 5,
+        "sha256": "ce2ff6c6f59719e7c45c78ee967978fc8e2d67a223711db596a701ca6c8cec39",
+        "targets": 1,
+        "travel_samples": 0,
+        "triangles": 36,
+        "vertices": 72
+      },
+      "status": "passed",
+      "code": "OK",
+      "exit": 0
+    },
+    {
+      "command": "animation validate contact.glb --profile rotor",
+      "milliseconds": 679.67,
+      "stdout_bytes": 975,
+      "metrics": {
+        "clips": 1,
+        "fixed": 2,
+        "images": 0,
+        "interval": [
+          0.0,
+          30.0
+        ],
+        "khronos": "passed",
+        "limits": "Sampled poses only. BVH surface overlap and vertex distances can miss contacts.",
+        "loop_gap": 0.0,
+        "materials": 3,
+        "moving": 1,
+        "nodes": 3,
+        "period_m": null,
+        "primitives": 3,
+        "samples": 5,
+        "targets": 1,
+        "travel_samples": 0,
+        "triangles": 36,
+        "vertices": 72
+      },
+      "status": "failed",
+      "code": "attachment.collision",
+      "exit": 1
+    },
+    {
+      "command": "voice build voice.json",
+      "milliseconds": 227.84,
+      "stdout_bytes": 350,
+      "metrics": {
+        "assembled": 1,
+        "banks": 1,
+        "dry_run": false,
+        "duration_s": 0.4,
+        "prepared": 2,
+        "rate": 48000,
+        "ready": 2,
+        "ready_slots": 2,
+        "recordings": 2,
+        "slots": 2
+      },
+      "status": "passed",
+      "code": "OK",
+      "exit": 0,
+      "decoded_sha256": "d7af934752cf0aa4224bc21a8a9ded12830446238523507d4ba39d96fb760cec"
+    },
+    {
+      "command": "build",
+      "milliseconds": 731.51,
+      "stdout_bytes": 445,
+      "metrics": {
+        "affected": 3,
+        "changed": 3,
+        "dry_run": false,
+        "factions": 1,
+        "files": 3,
+        "glbs": 1,
+        "hash_reuse": 0,
+        "processed": 1,
+        "reused": 0,
+        "sha256": "911e412be153696d74b5cbfb958789d4c37f7efcc71d9cd26ceb8b75c5228eed",
+        "units": 1,
+        "verified": 3
+      },
+      "status": "passed",
+      "code": "OK",
+      "exit": 0
+    },
+    {
+      "command": "project validate --changed-only",
+      "milliseconds": 129.44,
+      "stdout_bytes": 241,
+      "metrics": {
+        "affected": 0,
+        "changed": 0,
+        "factions": 1,
+        "files": 3,
+        "glbs": 1,
+        "hash_reuse": 0,
+        "processed": 0,
+        "reused": 1,
+        "units": 1
+      },
+      "status": "passed",
+      "code": "OK",
+      "exit": 0
+    }
+  ],
+  [
+    {
+      "command": "asset prepare static.glb --profile bake.json",
+      "milliseconds": 1266.72,
+      "stdout_bytes": 623,
+      "metrics": {
+        "clips": 1,
+        "fixed": 2,
+        "images": 0,
+        "interval": [
+          0.0,
+          30.0
+        ],
+        "khronos": "passed",
+        "limits": "Sampled poses only. BVH surface overlap and vertex distances can miss contacts.",
+        "loop_gap": 0.0,
+        "materials": 3,
+        "moving": 1,
+        "nodes": 3,
+        "period_m": null,
+        "primitives": 3,
+        "samples": 5,
+        "sha256": "ce2ff6c6f59719e7c45c78ee967978fc8e2d67a223711db596a701ca6c8cec39",
+        "targets": 1,
+        "travel_samples": 0,
+        "triangles": 36,
+        "vertices": 72
+      },
+      "status": "passed",
+      "code": "OK",
+      "exit": 0
+    },
+    {
+      "command": "animation validate contact.glb --profile rotor",
+      "milliseconds": 700.44,
+      "stdout_bytes": 975,
+      "metrics": {
+        "clips": 1,
+        "fixed": 2,
+        "images": 0,
+        "interval": [
+          0.0,
+          30.0
+        ],
+        "khronos": "passed",
+        "limits": "Sampled poses only. BVH surface overlap and vertex distances can miss contacts.",
+        "loop_gap": 0.0,
+        "materials": 3,
+        "moving": 1,
+        "nodes": 3,
+        "period_m": null,
+        "primitives": 3,
+        "samples": 5,
+        "targets": 1,
+        "travel_samples": 0,
+        "triangles": 36,
+        "vertices": 72
+      },
+      "status": "failed",
+      "code": "attachment.collision",
+      "exit": 1
+    },
+    {
+      "command": "voice build voice.json",
+      "milliseconds": 230.51,
+      "stdout_bytes": 350,
+      "metrics": {
+        "assembled": 1,
+        "banks": 1,
+        "dry_run": false,
+        "duration_s": 0.4,
+        "prepared": 2,
+        "rate": 48000,
+        "ready": 2,
+        "ready_slots": 2,
+        "recordings": 2,
+        "slots": 2
+      },
+      "status": "passed",
+      "code": "OK",
+      "exit": 0,
+      "decoded_sha256": "d7af934752cf0aa4224bc21a8a9ded12830446238523507d4ba39d96fb760cec"
+    },
+    {
+      "command": "build",
+      "milliseconds": 807.67,
+      "stdout_bytes": 445,
+      "metrics": {
+        "affected": 0,
+        "changed": 0,
+        "dry_run": false,
+        "factions": 1,
+        "files": 3,
+        "glbs": 1,
+        "hash_reuse": 0,
+        "processed": 1,
+        "reused": 0,
+        "sha256": "911e412be153696d74b5cbfb958789d4c37f7efcc71d9cd26ceb8b75c5228eed",
+        "units": 1,
+        "verified": 3
+      },
+      "status": "passed",
+      "code": "OK",
+      "exit": 0
+    },
+    {
+      "command": "project validate --changed-only",
+      "milliseconds": 153.91,
+      "stdout_bytes": 241,
+      "metrics": {
+        "affected": 0,
+        "changed": 0,
+        "factions": 1,
+        "files": 3,
+        "glbs": 1,
+        "hash_reuse": 0,
+        "processed": 0,
+        "reused": 1,
+        "units": 1
+      },
+      "status": "passed",
+      "code": "OK",
+      "exit": 0
+    }
+  ]
+]

@@ -1,0 +1,23 @@
+{
+  "root": "takes",
+  "takes": [
+    {
+      "file": "tone_0.wav",
+      "bank": "tones.ogg",
+      "start": 0.0,
+      "duration": 0.35
+    },
+    {
+      "file": "tone_1.wav",
+      "bank": "tones.ogg",
+      "start": 0.4,
+      "duration": 0.35
+    }
+  ],
+  "rate": 48000,
+  "channels": 1,
+  "inputs": [
+    44100,
+    48000
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "jobs": [
+    {"source":"static.glb"},
+    {"source":"mods/lab_unit/table.glb","views":["hero","right"],"frames":[0,8],"size":256,"samples":4},
+    {"source":"static.glb","other":"contact.glb","views":["hero","top"],"size":256,"samples":4}
+  ]
+}

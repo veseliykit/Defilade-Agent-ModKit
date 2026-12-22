@@ -1,0 +1,3539 @@
+{
+  "pairs": {
+    "active": {
+      "delta": {
+        "all_draw_calls": {
+          "baseline": 1432.0,
+          "candidate": 1822.0,
+          "delta": 390.0,
+          "percent": 27.23
+        },
+        "bodies": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "draw_calls": {
+          "baseline": 555,
+          "candidate": 748,
+          "delta": 193,
+          "percent": 34.77
+        },
+        "fps": {
+          "baseline": 419.7392,
+          "candidate": 380.0614,
+          "delta": -39.6778,
+          "percent": -9.45
+        },
+        "mean_ms": {
+          "baseline": 2.3824,
+          "candidate": 2.6312,
+          "delta": 0.2488,
+          "percent": 10.44
+        },
+        "median_ms": {
+          "baseline": 2.206,
+          "candidate": 2.4405,
+          "delta": 0.2345,
+          "percent": 10.63
+        },
+        "nodes": {
+          "baseline": 14265.0,
+          "candidate": 14583.0,
+          "delta": 318.0,
+          "percent": 2.23
+        },
+        "objects": {
+          "baseline": 46060.0,
+          "candidate": 47496.0,
+          "delta": 1436.0,
+          "percent": 3.12
+        },
+        "orphans": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "p95_ms": {
+          "baseline": 3.867,
+          "candidate": 4.148,
+          "delta": 0.281,
+          "percent": 7.27
+        },
+        "p99_ms": {
+          "baseline": 4.548,
+          "candidate": 4.752,
+          "delta": 0.204,
+          "percent": 4.49
+        },
+        "physics_ms": {
+          "baseline": 2.576,
+          "candidate": 2.853,
+          "delta": 0.277,
+          "percent": 10.75
+        },
+        "primitives": {
+          "baseline": 1711200,
+          "candidate": 2162128,
+          "delta": 450928,
+          "percent": 26.35
+        },
+        "process_ms": {
+          "baseline": 4.058,
+          "candidate": 6.181,
+          "delta": 2.123,
+          "percent": 52.32
+        },
+        "rendered": {
+          "baseline": 632,
+          "candidate": 826,
+          "delta": 194,
+          "percent": 30.7
+        },
+        "texture_bytes": {
+          "baseline": 5644451840.0,
+          "candidate": 6261287936.0,
+          "delta": 616836096.0,
+          "percent": 10.93
+        },
+        "video_bytes": {
+          "baseline": 5994117680.0,
+          "candidate": 6668074768.0,
+          "delta": 673957088.0,
+          "percent": 11.24
+        },
+        "viewport_cpu_ms": {
+          "baseline": 0.649,
+          "candidate": 0.665,
+          "delta": 0.016,
+          "percent": 2.47
+        },
+        "viewport_gpu_ms": {
+          "baseline": 1.924,
+          "candidate": 2.176,
+          "delta": 0.252,
+          "percent": 13.1
+        }
+      },
+      "israel": {
+        "il_troops": 32,
+        "il_vehicles": [
+          "Israel_Merkava",
+          "Israel_Namer_IFV",
+          "Israel_Eitan",
+          "Israel_Machbet",
+          "Israel_M113",
+          "Israel_D9",
+          "Israel_Merkava",
+          "Israel_Eitan"
+        ],
+        "mod": "israel",
+        "rounds": [
+          {
+            "all_draw_calls": 1822.0,
+            "bodies": 0.0,
+            "draw_calls": 748,
+            "fps": 300.9283640029491,
+            "mean_ms": 3.3230500000000003,
+            "median_ms": 3.1405,
+            "nodes": 14583.0,
+            "objects": 47484.0,
+            "orphans": 0.0,
+            "p95_ms": 5.364,
+            "p99_ms": 6.282,
+            "physics_ms": 4.076,
+            "primitives": 2162128,
+            "process_ms": 6.84,
+            "rendered": 826,
+            "texture_bytes": 6261287936.0,
+            "video_bytes": 6668074768.0,
+            "viewport_cpu_ms": 0.9890000224113464,
+            "viewport_gpu_ms": 2.1600000858306885
+          },
+          {
+            "all_draw_calls": 1822.0,
+            "bodies": 0.0,
+            "draw_calls": 748,
+            "fps": 381.034829631707,
+            "mean_ms": 2.6244319999999997,
+            "median_ms": 2.436,
+            "nodes": 14583.0,
+            "objects": 47494.0,
+            "orphans": 0.0,
+            "p95_ms": 4.148,
+            "p99_ms": 4.678,
+            "physics_ms": 3.371,
+            "primitives": 2162128,
+            "process_ms": 4.033,
+            "rendered": 826,
+            "texture_bytes": 6261287936.0,
+            "video_bytes": 6668074768.0,
+            "viewport_cpu_ms": 0.6629999876022339,
+            "viewport_gpu_ms": 2.1760001182556152
+          },
+          {
+            "all_draw_calls": 1822.0,
+            "bodies": 0.0,
+            "draw_calls": 748,
+            "fps": 383.1270832535152,
+            "mean_ms": 2.6101,
+            "median_ms": 2.4405,
+            "nodes": 14583.0,
+            "objects": 47496.0,
+            "orphans": 0.0,
+            "p95_ms": 3.984,
+            "p99_ms": 4.7,
+            "physics_ms": 2.2590000000000003,
+            "primitives": 2162128,
+            "process_ms": 4.394,
+            "rendered": 826,
+            "texture_bytes": 6261287936.0,
+            "video_bytes": 6668074768.0,
+            "viewport_cpu_ms": 0.6650000214576721,
+            "viewport_gpu_ms": 2.174999952316284
+          },
+          {
+            "all_draw_calls": 1822.0,
+            "bodies": 0.0,
+            "draw_calls": 748,
+            "fps": 380.06137231040066,
+            "mean_ms": 2.631154,
+            "median_ms": 2.4135,
+            "nodes": 14583.0,
+            "objects": 47499.0,
+            "orphans": 0.0,
+            "p95_ms": 4.127,
+            "p99_ms": 4.752,
+            "physics_ms": 2.835,
+            "primitives": 2162128,
+            "process_ms": 6.503,
+            "rendered": 826,
+            "texture_bytes": 6261287936.0,
+            "video_bytes": 6668074768.0,
+            "viewport_cpu_ms": 0.652999997138977,
+            "viewport_gpu_ms": 2.1760001182556152
+          },
+          {
+            "all_draw_calls": 1822.0,
+            "bodies": 0.0,
+            "draw_calls": 748,
+            "fps": 278.2926191231556,
+            "mean_ms": 3.59334,
+            "median_ms": 2.976,
+            "nodes": 14583.0,
+            "objects": 47500.0,
+            "orphans": 0.0,
+            "p95_ms": 5.706,
+            "p99_ms": 6.171,
+            "physics_ms": 2.853,
+            "primitives": 2162128,
+            "process_ms": 6.181,
+            "rendered": 826,
+            "texture_bytes": 6261287936.0,
+            "video_bytes": 6668074768.0,
+            "viewport_cpu_ms": 0.7080000042915344,
+            "viewport_gpu_ms": 2.180999994277954
+          }
+        ],
+        "sim_seconds": [
+          1.667,
+          1.333,
+          1.3,
+          1.333,
+          1.8
+        ],
+        "summary": {
+          "all_draw_calls": 1822.0,
+          "bodies": 0.0,
+          "draw_calls": 748,
+          "fps": 380.0614,
+          "mean_ms": 2.6312,
+          "median_ms": 2.4405,
+          "nodes": 14583.0,
+          "objects": 47496.0,
+          "orphans": 0.0,
+          "p95_ms": 4.148,
+          "p99_ms": 4.752,
+          "physics_ms": 2.853,
+          "primitives": 2162128,
+          "process_ms": 6.181,
+          "rendered": 826,
+          "texture_bytes": 6261287936.0,
+          "video_bytes": 6668074768.0,
+          "viewport_cpu_ms": 0.665,
+          "viewport_gpu_ms": 2.176
+        }
+      },
+      "protocol": {
+        "bridge": "a597332e3c5db379055094ac389c33adcb494752659b64e4978b1e20096785bb",
+        "conditions": {
+          "camera": {
+            "current": true,
+            "far": 177.87669372558594,
+            "fov": 75.0,
+            "near": 8.0,
+            "position": [
+              36.91499328613281,
+              36.91446304321289,
+              36.91499328613281
+            ],
+            "projection": 1,
+            "rotation": [
+              -0.6154729127883911,
+              0.7853981852531433,
+              0.0
+            ],
+            "size": 48.0
+          },
+          "cap": 0,
+          "fixture": {
+            "flag": 505664,
+            "fx": 4782,
+            "graphics": 4,
+            "layout": 0,
+            "map": 451206,
+            "mode": 7,
+            "paused": false,
+            "positions": [
+              [
+                0,
+                "(-5.6, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(-4.0, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(-2.4, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(-0.8, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(0.8, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(2.4, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(4.0, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(5.6, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(-5.6, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(-4.0, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(-2.4, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(-0.8, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(0.8, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(2.4, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(4.0, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(5.6, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(-5.6, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(-4.0, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(-2.4, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(-0.8, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(0.8, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(2.4, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(4.0, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(5.6, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(-5.6, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(-4.0, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(-2.4, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(-0.8, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(0.8, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(2.4, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(4.0, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(5.6, 0.0, 13.0)"
+              ],
+              [
+                0,
+                7,
+                "(-12.0, 0.0, -12.0)"
+              ],
+              [
+                0,
+                9,
+                "(-4.0, 0.0, -12.0)"
+              ],
+              [
+                0,
+                19,
+                "(4.0, 0.0, -12.0)"
+              ],
+              [
+                0,
+                13,
+                "(12.0, 0.0, -12.0)"
+              ],
+              [
+                0,
+                1,
+                "(-12.0, 0.0, -2.0)"
+              ],
+              [
+                0,
+                24,
+                "(-4.0, 0.0, -2.0)"
+              ],
+              [
+                0,
+                7,
+                "(4.0, 0.0, -2.0)"
+              ],
+              [
+                0,
+                19,
+                "(12.0, 0.0, -2.0)"
+              ]
+            ],
+            "style": 1,
+            "team": 0,
+            "west": true
+          },
+          "hz": 30,
+          "match": true,
+          "msaa": 1,
+          "scale": 0.635410726070404,
+          "scope": "game",
+          "size": [
+            3440,
+            1440
+          ],
+          "soldiers": 32,
+          "vehicles": 8,
+          "vsync": 1
+        },
+        "engine": "4.7.1-stable (defilade_mt8a)",
+        "fixture": "45ba5cfd895f012524005cc66b76a3b05ac5904fe7c6c45a0fb32090d414ac34",
+        "game": "0.1.261",
+        "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+        "protocol": "forced-draw-v1",
+        "renderer": "forward_plus",
+        "sdk": "1.1.3",
+        "settings": {
+          "frames": 500,
+          "rounds": 5,
+          "scope": "game",
+          "warmup": 120
+        },
+        "sync": true
+      },
+      "west": {
+        "il_troops": 0,
+        "il_vehicles": [],
+        "mod": null,
+        "rounds": [
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 406.91428757446533,
+            "mean_ms": 2.45752,
+            "median_ms": 2.1745,
+            "nodes": 14265.0,
+            "objects": 46049.0,
+            "orphans": 0.0,
+            "p95_ms": 4.314,
+            "p99_ms": 4.811,
+            "physics_ms": 3.22,
+            "primitives": 1711200,
+            "process_ms": 9.665999999999999,
+            "rendered": 632,
+            "texture_bytes": 5644451840.0,
+            "video_bytes": 5994117680.0,
+            "viewport_cpu_ms": 0.5720000267028809,
+            "viewport_gpu_ms": 1.9229999780654907
+          },
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 448.5998749303549,
+            "mean_ms": 2.229158,
+            "median_ms": 2.0475,
+            "nodes": 14265.0,
+            "objects": 46052.0,
+            "orphans": 0.0,
+            "p95_ms": 3.426,
+            "p99_ms": 4.173,
+            "physics_ms": 2.306,
+            "primitives": 1711200,
+            "process_ms": 4.195,
+            "rendered": 632,
+            "texture_bytes": 5644451840.0,
+            "video_bytes": 5994117680.0,
+            "viewport_cpu_ms": 0.5260000228881836,
+            "viewport_gpu_ms": 1.9240000247955322
+          },
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 415.3834778729375,
+            "mean_ms": 2.407414,
+            "median_ms": 2.2545,
+            "nodes": 14265.0,
+            "objects": 46060.0,
+            "orphans": 0.0,
+            "p95_ms": 3.867,
+            "p99_ms": 4.681,
+            "physics_ms": 2.5669999999999997,
+            "primitives": 1711200,
+            "process_ms": 4.058,
+            "rendered": 632,
+            "texture_bytes": 5644451840.0,
+            "video_bytes": 5994117680.0,
+            "viewport_cpu_ms": 0.7419999837875366,
+            "viewport_gpu_ms": 1.9220000505447388
+          },
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 419.7391572980887,
+            "mean_ms": 2.3824319999999997,
+            "median_ms": 2.239,
+            "nodes": 14265.0,
+            "objects": 46070.0,
+            "orphans": 0.0,
+            "p95_ms": 3.923,
+            "p99_ms": 4.454,
+            "physics_ms": 2.576,
+            "primitives": 1711200,
+            "process_ms": 4.052,
+            "rendered": 632,
+            "texture_bytes": 5644451840.0,
+            "video_bytes": 5994117680.0,
+            "viewport_cpu_ms": 0.656000018119812,
+            "viewport_gpu_ms": 1.9249999523162842
+          },
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 427.80968287323833,
+            "mean_ms": 2.337488,
+            "median_ms": 2.206,
+            "nodes": 14265.0,
+            "objects": 46070.0,
+            "orphans": 0.0,
+            "p95_ms": 3.764,
+            "p99_ms": 4.548,
+            "physics_ms": 2.584,
+            "primitives": 1711200,
+            "process_ms": 3.0010000000000003,
+            "rendered": 632,
+            "texture_bytes": 5644451840.0,
+            "video_bytes": 5994117680.0,
+            "viewport_cpu_ms": 0.6489999890327454,
+            "viewport_gpu_ms": 1.9240000247955322
+          }
+        ],
+        "sim_seconds": [
+          1.233,
+          1.133,
+          1.2,
+          1.2,
+          1.167
+        ],
+        "summary": {
+          "all_draw_calls": 1432.0,
+          "bodies": 0.0,
+          "draw_calls": 555,
+          "fps": 419.7392,
+          "mean_ms": 2.3824,
+          "median_ms": 2.206,
+          "nodes": 14265.0,
+          "objects": 46060.0,
+          "orphans": 0.0,
+          "p95_ms": 3.867,
+          "p99_ms": 4.548,
+          "physics_ms": 2.576,
+          "primitives": 1711200,
+          "process_ms": 4.058,
+          "rendered": 632,
+          "texture_bytes": 5644451840.0,
+          "video_bytes": 5994117680.0,
+          "viewport_cpu_ms": 0.649,
+          "viewport_gpu_ms": 1.924
+        }
+      }
+    },
+    "active07": {
+      "delta": {
+        "all_draw_calls": {
+          "baseline": 1432.0,
+          "candidate": 1822.0,
+          "delta": 390.0,
+          "percent": 27.23
+        },
+        "bodies": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "draw_calls": {
+          "baseline": 555,
+          "candidate": 748,
+          "delta": 193,
+          "percent": 34.77
+        },
+        "fps": {
+          "baseline": 440.3645,
+          "candidate": 300.9211,
+          "delta": -139.4434,
+          "percent": -31.67
+        },
+        "mean_ms": {
+          "baseline": 2.2708,
+          "candidate": 3.3231,
+          "delta": 1.0523,
+          "percent": 46.34
+        },
+        "median_ms": {
+          "baseline": 2.109,
+          "candidate": 2.7535,
+          "delta": 0.6445,
+          "percent": 30.56
+        },
+        "nodes": {
+          "baseline": 14265.0,
+          "candidate": 14583.0,
+          "delta": 318.0,
+          "percent": 2.23
+        },
+        "objects": {
+          "baseline": 46063.0,
+          "candidate": 47506.0,
+          "delta": 1443.0,
+          "percent": 3.13
+        },
+        "orphans": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "p95_ms": {
+          "baseline": 3.368,
+          "candidate": 5.162,
+          "delta": 1.794,
+          "percent": 53.27
+        },
+        "p99_ms": {
+          "baseline": 4.081,
+          "candidate": 6.27,
+          "delta": 2.189,
+          "percent": 53.64
+        },
+        "physics_ms": {
+          "baseline": 2.336,
+          "candidate": 3.141,
+          "delta": 0.805,
+          "percent": 34.46
+        },
+        "primitives": {
+          "baseline": 1711200,
+          "candidate": 2162128,
+          "delta": 450928,
+          "percent": 26.35
+        },
+        "process_ms": {
+          "baseline": 4.159,
+          "candidate": 6.661,
+          "delta": 2.502,
+          "percent": 60.16
+        },
+        "rendered": {
+          "baseline": 632,
+          "candidate": 826,
+          "delta": 194,
+          "percent": 30.7
+        },
+        "texture_bytes": {
+          "baseline": 5644451840.0,
+          "candidate": 6261287936.0,
+          "delta": 616836096.0,
+          "percent": 10.93
+        },
+        "video_bytes": {
+          "baseline": 6003030576.0,
+          "candidate": 6668215760.0,
+          "delta": 665185184.0,
+          "percent": 11.08
+        },
+        "viewport_cpu_ms": {
+          "baseline": 0.531,
+          "candidate": 0.789,
+          "delta": 0.258,
+          "percent": 48.59
+        },
+        "viewport_gpu_ms": {
+          "baseline": 1.934,
+          "candidate": 2.164,
+          "delta": 0.23,
+          "percent": 11.89
+        }
+      },
+      "israel": {
+        "il_troops": 32,
+        "il_vehicles": [
+          "Israel_Merkava",
+          "Israel_Namer_IFV",
+          "Israel_Eitan",
+          "Israel_Machbet",
+          "Israel_M113",
+          "Israel_D9",
+          "Israel_Merkava",
+          "Israel_Eitan"
+        ],
+        "mod": "israel",
+        "rounds": [
+          {
+            "all_draw_calls": 1822.0,
+            "bodies": 0.0,
+            "draw_calls": 748,
+            "fps": 332.334115426285,
+            "mean_ms": 3.00902,
+            "median_ms": 2.7535,
+            "nodes": 14583.0,
+            "objects": 47412.0,
+            "orphans": 0.0,
+            "p95_ms": 5.162,
+            "p99_ms": 6.676,
+            "physics_ms": 3.8939999999999997,
+            "primitives": 2162128,
+            "process_ms": 8.956000000000001,
+            "rendered": 826,
+            "texture_bytes": 6261287936.0,
+            "video_bytes": 6668215760.0,
+            "viewport_cpu_ms": 0.7889999747276306,
+            "viewport_gpu_ms": 2.1549999713897705
+          },
+          {
+            "all_draw_calls": 1822.0,
+            "bodies": 0.0,
+            "draw_calls": 748,
+            "fps": 274.446605863936,
+            "mean_ms": 3.643696,
+            "median_ms": 2.9755,
+            "nodes": 14583.0,
+            "objects": 47489.0,
+            "orphans": 0.0,
+            "p95_ms": 5.655,
+            "p99_ms": 6.27,
+            "physics_ms": 2.839,
+            "primitives": 2162128,
+            "process_ms": 6.6610000000000005,
+            "rendered": 826,
+            "texture_bytes": 6261287936.0,
+            "video_bytes": 6668215760.0,
+            "viewport_cpu_ms": 0.7919999957084656,
+            "viewport_gpu_ms": 2.1570000648498535
+          },
+          {
+            "all_draw_calls": 1822.0,
+            "bodies": 0.0,
+            "draw_calls": 748,
+            "fps": 300.92111954693314,
+            "mean_ms": 3.32313,
+            "median_ms": 2.471,
+            "nodes": 14583.0,
+            "objects": 47506.0,
+            "orphans": 0.0,
+            "p95_ms": 5.14,
+            "p99_ms": 5.811,
+            "physics_ms": 3.3409999999999997,
+            "primitives": 2162128,
+            "process_ms": 6.05,
+            "rendered": 826,
+            "texture_bytes": 6261287936.0,
+            "video_bytes": 6668215760.0,
+            "viewport_cpu_ms": 0.6740000247955322,
+            "viewport_gpu_ms": 2.1640000343322754
+          },
+          {
+            "all_draw_calls": 1822.0,
+            "bodies": 0.0,
+            "draw_calls": 748,
+            "fps": 378.9279673091264,
+            "mean_ms": 2.639024,
+            "median_ms": 2.4565,
+            "nodes": 14583.0,
+            "objects": 47512.0,
+            "orphans": 0.0,
+            "p95_ms": 3.943,
+            "p99_ms": 4.632,
+            "physics_ms": 2.78,
+            "primitives": 2162128,
+            "process_ms": 138.351,
+            "rendered": 826,
+            "texture_bytes": 6261287936.0,
+            "video_bytes": 6668215760.0,
+            "viewport_cpu_ms": 0.6930000185966492,
+            "viewport_gpu_ms": 2.1659998893737793
+          },
+          {
+            "all_draw_calls": 1822.0,
+            "bodies": 0.0,
+            "draw_calls": 748,
+            "fps": 241.8697889153978,
+            "mean_ms": 4.134456,
+            "median_ms": 3.5715,
+            "nodes": 14583.0,
+            "objects": 47512.0,
+            "orphans": 0.0,
+            "p95_ms": 6.403,
+            "p99_ms": 7.287,
+            "physics_ms": 3.141,
+            "primitives": 2162128,
+            "process_ms": 5.83,
+            "rendered": 826,
+            "texture_bytes": 6261287936.0,
+            "video_bytes": 6668215760.0,
+            "viewport_cpu_ms": 0.9049999713897705,
+            "viewport_gpu_ms": 2.1740000247955322
+          }
+        ],
+        "sim_seconds": [
+          1.5,
+          1.833,
+          1.633,
+          1.333,
+          2.067
+        ],
+        "summary": {
+          "all_draw_calls": 1822.0,
+          "bodies": 0.0,
+          "draw_calls": 748,
+          "fps": 300.9211,
+          "mean_ms": 3.3231,
+          "median_ms": 2.7535,
+          "nodes": 14583.0,
+          "objects": 47506.0,
+          "orphans": 0.0,
+          "p95_ms": 5.162,
+          "p99_ms": 6.27,
+          "physics_ms": 3.141,
+          "primitives": 2162128,
+          "process_ms": 6.661,
+          "rendered": 826,
+          "texture_bytes": 6261287936.0,
+          "video_bytes": 6668215760.0,
+          "viewport_cpu_ms": 0.789,
+          "viewport_gpu_ms": 2.164
+        }
+      },
+      "protocol": {
+        "bridge": "28381047a96af40911da332d0071243be70f6bef27fe308d7c10523bb717852a",
+        "conditions": {
+          "camera": {
+            "current": true,
+            "far": 177.87669372558594,
+            "fov": 75.0,
+            "near": 8.0,
+            "position": [
+              36.91499328613281,
+              36.91446304321289,
+              36.91499328613281
+            ],
+            "projection": 1,
+            "rotation": [
+              -0.6154729127883911,
+              0.7853981852531433,
+              0.0
+            ],
+            "size": 48.0
+          },
+          "cap": 0,
+          "fixture": {
+            "flag": 505664,
+            "fx": 4782,
+            "graphics": 4,
+            "layout": 0,
+            "map": 451206,
+            "mode": 7,
+            "paused": false,
+            "positions": [
+              [
+                0,
+                "(-5.6, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(-4.0, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(-2.4, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(-0.8, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(0.8, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(2.4, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(4.0, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(5.6, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(-5.6, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(-4.0, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(-2.4, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(-0.8, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(0.8, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(2.4, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(4.0, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(5.6, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(-5.6, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(-4.0, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(-2.4, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(-0.8, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(0.8, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(2.4, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(4.0, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(5.6, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(-5.6, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(-4.0, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(-2.4, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(-0.8, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(0.8, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(2.4, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(4.0, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(5.6, 0.0, 13.0)"
+              ],
+              [
+                0,
+                7,
+                "(-12.0, 0.0, -12.0)"
+              ],
+              [
+                0,
+                9,
+                "(-4.0, 0.0, -12.0)"
+              ],
+              [
+                0,
+                19,
+                "(4.0, 0.0, -12.0)"
+              ],
+              [
+                0,
+                13,
+                "(12.0, 0.0, -12.0)"
+              ],
+              [
+                0,
+                1,
+                "(-12.0, 0.0, -2.0)"
+              ],
+              [
+                0,
+                24,
+                "(-4.0, 0.0, -2.0)"
+              ],
+              [
+                0,
+                7,
+                "(4.0, 0.0, -2.0)"
+              ],
+              [
+                0,
+                19,
+                "(12.0, 0.0, -2.0)"
+              ]
+            ],
+            "style": 1,
+            "team": 0,
+            "west": true
+          },
+          "hz": 30,
+          "match": true,
+          "msaa": 1,
+          "scale": 0.635410726070404,
+          "scope": "game",
+          "size": [
+            3440,
+            1440
+          ],
+          "soldiers": 32,
+          "vehicles": 8,
+          "vsync": 1
+        },
+        "engine": "4.7.1-stable (defilade_mt8a)",
+        "fixture": "45ba5cfd895f012524005cc66b76a3b05ac5904fe7c6c45a0fb32090d414ac34",
+        "game": "0.1.261",
+        "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+        "protocol": "forced-draw-v1",
+        "renderer": "forward_plus",
+        "sdk": "1.1.3",
+        "settings": {
+          "frames": 500,
+          "rounds": 5,
+          "scope": "game",
+          "warmup": 120
+        },
+        "sync": true
+      },
+      "west": {
+        "il_troops": 0,
+        "il_vehicles": [],
+        "mod": null,
+        "rounds": [
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 441.2848449545697,
+            "mean_ms": 2.2661100000000003,
+            "median_ms": 2.0755,
+            "nodes": 14265.0,
+            "objects": 46048.0,
+            "orphans": 0.0,
+            "p95_ms": 3.368,
+            "p99_ms": 4.081,
+            "physics_ms": 3.476,
+            "primitives": 1711200,
+            "process_ms": 5.26,
+            "rendered": 632,
+            "texture_bytes": 5644451840.0,
+            "video_bytes": 6003030576.0,
+            "viewport_cpu_ms": 0.531000018119812,
+            "viewport_gpu_ms": 1.9279999732971191
+          },
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 443.5270334162137,
+            "mean_ms": 2.254654,
+            "median_ms": 2.019,
+            "nodes": 14265.0,
+            "objects": 46047.0,
+            "orphans": 0.0,
+            "p95_ms": 3.407,
+            "p99_ms": 3.957,
+            "physics_ms": 2.129,
+            "primitives": 1711200,
+            "process_ms": 3.221,
+            "rendered": 632,
+            "texture_bytes": 5644451840.0,
+            "video_bytes": 6003030576.0,
+            "viewport_cpu_ms": 0.5239999890327454,
+            "viewport_gpu_ms": 1.9290000200271606
+          },
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 437.47096286483986,
+            "mean_ms": 2.285866,
+            "median_ms": 2.109,
+            "nodes": 14265.0,
+            "objects": 46063.0,
+            "orphans": 0.0,
+            "p95_ms": 3.487,
+            "p99_ms": 4.218,
+            "physics_ms": 2.989,
+            "primitives": 1711200,
+            "process_ms": 4.159000000000001,
+            "rendered": 632,
+            "texture_bytes": 5644451840.0,
+            "video_bytes": 6003030576.0,
+            "viewport_cpu_ms": 0.5189999938011169,
+            "viewport_gpu_ms": 1.934000015258789
+          },
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 440.3645161318733,
+            "mean_ms": 2.270846,
+            "median_ms": 2.1245,
+            "nodes": 14265.0,
+            "objects": 46066.0,
+            "orphans": 0.0,
+            "p95_ms": 3.29,
+            "p99_ms": 4.061,
+            "physics_ms": 2.336,
+            "primitives": 1711200,
+            "process_ms": 4.296,
+            "rendered": 632,
+            "texture_bytes": 5644451840.0,
+            "video_bytes": 6003030576.0,
+            "viewport_cpu_ms": 0.5389999747276306,
+            "viewport_gpu_ms": 1.9359999895095825
+          },
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 435.02470940349417,
+            "mean_ms": 2.29872,
+            "median_ms": 2.128,
+            "nodes": 14265.0,
+            "objects": 46068.0,
+            "orphans": 0.0,
+            "p95_ms": 3.34,
+            "p99_ms": 4.336,
+            "physics_ms": 2.118,
+            "primitives": 1711200,
+            "process_ms": 3.094,
+            "rendered": 632,
+            "texture_bytes": 5644451840.0,
+            "video_bytes": 6003030576.0,
+            "viewport_cpu_ms": 0.531000018119812,
+            "viewport_gpu_ms": 1.9359999895095825
+          }
+        ],
+        "sim_seconds": [
+          1.133,
+          1.133,
+          1.167,
+          1.133,
+          1.133
+        ],
+        "summary": {
+          "all_draw_calls": 1432.0,
+          "bodies": 0.0,
+          "draw_calls": 555,
+          "fps": 440.3645,
+          "mean_ms": 2.2708,
+          "median_ms": 2.109,
+          "nodes": 14265.0,
+          "objects": 46063.0,
+          "orphans": 0.0,
+          "p95_ms": 3.368,
+          "p99_ms": 4.081,
+          "physics_ms": 2.336,
+          "primitives": 1711200,
+          "process_ms": 4.159,
+          "rendered": 632,
+          "texture_bytes": 5644451840.0,
+          "video_bytes": 6003030576.0,
+          "viewport_cpu_ms": 0.531,
+          "viewport_gpu_ms": 1.934
+        }
+      }
+    },
+    "fixed": {
+      "delta": {
+        "all_draw_calls": {
+          "baseline": 1432.0,
+          "candidate": 1820.0,
+          "delta": 388.0,
+          "percent": 27.09
+        },
+        "bodies": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "draw_calls": {
+          "baseline": 555,
+          "candidate": 746,
+          "delta": 191,
+          "percent": 34.41
+        },
+        "fps": {
+          "baseline": 475.3147,
+          "candidate": 440.8102,
+          "delta": -34.5045,
+          "percent": -7.26
+        },
+        "mean_ms": {
+          "baseline": 2.1039,
+          "candidate": 2.2686,
+          "delta": 0.1647,
+          "percent": 7.83
+        },
+        "median_ms": {
+          "baseline": 1.9435,
+          "candidate": 2.152,
+          "delta": 0.2085,
+          "percent": 10.73
+        },
+        "nodes": {
+          "baseline": 14265.0,
+          "candidate": 14583.0,
+          "delta": 318.0,
+          "percent": 2.23
+        },
+        "objects": {
+          "baseline": 45971.0,
+          "candidate": 47408.0,
+          "delta": 1437.0,
+          "percent": 3.13
+        },
+        "orphans": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "p95_ms": {
+          "baseline": 2.652,
+          "candidate": 2.635,
+          "delta": -0.017,
+          "percent": -0.64
+        },
+        "p99_ms": {
+          "baseline": 2.876,
+          "candidate": 2.914,
+          "delta": 0.038,
+          "percent": 1.32
+        },
+        "physics_ms": {
+          "baseline": 0.049,
+          "candidate": 0.049,
+          "delta": 0.0,
+          "percent": 0.0
+        },
+        "primitives": {
+          "baseline": 1711200,
+          "candidate": 2161907,
+          "delta": 450707,
+          "percent": 26.34
+        },
+        "process_ms": {
+          "baseline": 3.684,
+          "candidate": 3.462,
+          "delta": -0.222,
+          "percent": -6.03
+        },
+        "rendered": {
+          "baseline": 632,
+          "candidate": 824,
+          "delta": 192,
+          "percent": 30.38
+        },
+        "texture_bytes": {
+          "baseline": 5644304384.0,
+          "candidate": 6261140480.0,
+          "delta": 616836096.0,
+          "percent": 10.93
+        },
+        "video_bytes": {
+          "baseline": 5985860144.0,
+          "candidate": 6668320528.0,
+          "delta": 682460384.0,
+          "percent": 11.4
+        },
+        "viewport_cpu_ms": {
+          "baseline": 0.768,
+          "candidate": 0.897,
+          "delta": 0.129,
+          "percent": 16.8
+        },
+        "viewport_gpu_ms": {
+          "baseline": 1.894,
+          "candidate": 2.107,
+          "delta": 0.213,
+          "percent": 11.25
+        }
+      },
+      "israel": {
+        "il_troops": 32,
+        "il_vehicles": [
+          "Israel_Merkava",
+          "Israel_Namer_IFV",
+          "Israel_Eitan",
+          "Israel_Machbet",
+          "Israel_M113",
+          "Israel_D9",
+          "Israel_Merkava",
+          "Israel_Eitan"
+        ],
+        "mod": "israel",
+        "rounds": [
+          {
+            "all_draw_calls": 1820.0,
+            "bodies": 0.0,
+            "draw_calls": 746,
+            "fps": 434.1738214894333,
+            "mean_ms": 2.303225,
+            "median_ms": 2.2015,
+            "nodes": 14583.0,
+            "objects": 47408.0,
+            "orphans": 0.0,
+            "p95_ms": 2.711,
+            "p99_ms": 2.914,
+            "physics_ms": 0.193,
+            "primitives": 2161907,
+            "process_ms": 6.827,
+            "rendered": 824,
+            "texture_bytes": 6261140480.0,
+            "video_bytes": 6668320528.0,
+            "viewport_cpu_ms": 0.9419999718666077,
+            "viewport_gpu_ms": 2.1059999465942383
+          },
+          {
+            "all_draw_calls": 1820.0,
+            "bodies": 0.0,
+            "draw_calls": 746,
+            "fps": 441.59696181290275,
+            "mean_ms": 2.264508333333333,
+            "median_ms": 2.1485,
+            "nodes": 14583.0,
+            "objects": 47408.0,
+            "orphans": 0.0,
+            "p95_ms": 2.662,
+            "p99_ms": 2.977,
+            "physics_ms": 0.049,
+            "primitives": 2161907,
+            "process_ms": 3.306,
+            "rendered": 824,
+            "texture_bytes": 6261140480.0,
+            "video_bytes": 6668320528.0,
+            "viewport_cpu_ms": 0.9869999885559082,
+            "viewport_gpu_ms": 2.1070001125335693
+          },
+          {
+            "all_draw_calls": 1820.0,
+            "bodies": 0.0,
+            "draw_calls": 746,
+            "fps": 440.8102091644442,
+            "mean_ms": 2.2685500000000003,
+            "median_ms": 2.151,
+            "nodes": 14583.0,
+            "objects": 47408.0,
+            "orphans": 0.0,
+            "p95_ms": 2.596,
+            "p99_ms": 2.959,
+            "physics_ms": 0.049,
+            "primitives": 2161907,
+            "process_ms": 3.9579999999999997,
+            "rendered": 824,
+            "texture_bytes": 6261140480.0,
+            "video_bytes": 6668320528.0,
+            "viewport_cpu_ms": 0.6940000057220459,
+            "viewport_gpu_ms": 2.2929999828338623
+          },
+          {
+            "all_draw_calls": 1820.0,
+            "bodies": 0.0,
+            "draw_calls": 746,
+            "fps": 439.834866442921,
+            "mean_ms": 2.2735805555555557,
+            "median_ms": 2.152,
+            "nodes": 14583.0,
+            "objects": 47408.0,
+            "orphans": 0.0,
+            "p95_ms": 2.635,
+            "p99_ms": 2.888,
+            "physics_ms": 0.106,
+            "primitives": 2161907,
+            "process_ms": 3.4619999999999997,
+            "rendered": 824,
+            "texture_bytes": 6261140480.0,
+            "video_bytes": 6668320528.0,
+            "viewport_cpu_ms": 0.8370000123977661,
+            "viewport_gpu_ms": 2.1050000190734863
+          },
+          {
+            "all_draw_calls": 1820.0,
+            "bodies": 0.0,
+            "draw_calls": 746,
+            "fps": 440.9743573411206,
+            "mean_ms": 2.2677055555555556,
+            "median_ms": 2.155,
+            "nodes": 14583.0,
+            "objects": 47408.0,
+            "orphans": 0.0,
+            "p95_ms": 2.59,
+            "p99_ms": 2.828,
+            "physics_ms": 0.038,
+            "primitives": 2161907,
+            "process_ms": 3.334,
+            "rendered": 824,
+            "texture_bytes": 6261140480.0,
+            "video_bytes": 6668320528.0,
+            "viewport_cpu_ms": 0.8970000147819519,
+            "viewport_gpu_ms": 2.114000082015991
+          }
+        ],
+        "sim_seconds": [],
+        "summary": {
+          "all_draw_calls": 1820.0,
+          "bodies": 0.0,
+          "draw_calls": 746,
+          "fps": 440.8102,
+          "mean_ms": 2.2686,
+          "median_ms": 2.152,
+          "nodes": 14583.0,
+          "objects": 47408.0,
+          "orphans": 0.0,
+          "p95_ms": 2.635,
+          "p99_ms": 2.914,
+          "physics_ms": 0.049,
+          "primitives": 2161907,
+          "process_ms": 3.462,
+          "rendered": 824,
+          "texture_bytes": 6261140480.0,
+          "video_bytes": 6668320528.0,
+          "viewport_cpu_ms": 0.897,
+          "viewport_gpu_ms": 2.107
+        }
+      },
+      "protocol": {
+        "bridge": "a597332e3c5db379055094ac389c33adcb494752659b64e4978b1e20096785bb",
+        "conditions": {
+          "camera": {
+            "current": true,
+            "far": 177.87669372558594,
+            "fov": 75.0,
+            "near": 8.0,
+            "position": [
+              36.91499328613281,
+              36.91446304321289,
+              36.91499328613281
+            ],
+            "projection": 1,
+            "rotation": [
+              -0.6154729127883911,
+              0.7853981852531433,
+              0.0
+            ],
+            "size": 48.0
+          },
+          "cap": 0,
+          "fixture": {
+            "flag": 505664,
+            "fx": 4782,
+            "graphics": 4,
+            "layout": 0,
+            "map": 451206,
+            "mode": 7,
+            "paused": true,
+            "positions": [
+              [
+                0,
+                "(-5.6, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(-4.0, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(-2.4, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(-0.8, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(0.8, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(2.4, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(4.0, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(5.6, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(-5.6, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(-4.0, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(-2.4, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(-0.8, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(0.8, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(2.4, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(4.0, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(5.6, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(-5.6, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(-4.0, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(-2.4, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(-0.8, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(0.8, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(2.4, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(4.0, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(5.6, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(-5.6, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(-4.0, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(-2.4, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(-0.8, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(0.8, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(2.4, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(4.0, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(5.6, 0.0, 13.0)"
+              ],
+              [
+                0,
+                7,
+                "(-12.0, 0.0, -12.0)"
+              ],
+              [
+                0,
+                9,
+                "(-4.0, 0.0, -12.0)"
+              ],
+              [
+                0,
+                19,
+                "(4.0, 0.0, -12.0)"
+              ],
+              [
+                0,
+                13,
+                "(12.0, 0.0, -12.0)"
+              ],
+              [
+                0,
+                1,
+                "(-12.0, 0.0, -2.0)"
+              ],
+              [
+                0,
+                24,
+                "(-4.0, 0.0, -2.0)"
+              ],
+              [
+                0,
+                7,
+                "(4.0, 0.0, -2.0)"
+              ],
+              [
+                0,
+                19,
+                "(12.0, 0.0, -2.0)"
+              ]
+            ],
+            "style": 1,
+            "team": 0,
+            "west": true
+          },
+          "hz": 30,
+          "match": true,
+          "msaa": 1,
+          "scale": 0.635410726070404,
+          "scope": "game",
+          "size": [
+            3440,
+            1440
+          ],
+          "soldiers": 32,
+          "vehicles": 8,
+          "vsync": 1
+        },
+        "engine": "4.7.1-stable (defilade_mt8a)",
+        "fixture": "a5509e6052d2f02293460b69ba7abaed853c0da71936a4e8cf77e7ead9e0dd4f",
+        "game": "0.1.261",
+        "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+        "protocol": "forced-draw-v1",
+        "renderer": "forward_plus",
+        "sdk": "1.1.3",
+        "settings": {
+          "frames": 360,
+          "rounds": 5,
+          "scope": "game",
+          "warmup": 120
+        },
+        "sync": true
+      },
+      "west": {
+        "il_troops": 0,
+        "il_vehicles": [],
+        "mod": null,
+        "rounds": [
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 483.4641820188927,
+            "mean_ms": 2.0684055555555556,
+            "median_ms": 1.936,
+            "nodes": 14265.0,
+            "objects": 45971.0,
+            "orphans": 0.0,
+            "p95_ms": 2.526,
+            "p99_ms": 2.747,
+            "physics_ms": 0.096,
+            "primitives": 1711200,
+            "process_ms": 8.007,
+            "rendered": 632,
+            "texture_bytes": 5644304384.0,
+            "video_bytes": 5985860144.0,
+            "viewport_cpu_ms": 0.7599999904632568,
+            "viewport_gpu_ms": 1.8919999599456787
+          },
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 473.5334275138706,
+            "mean_ms": 2.1117833333333333,
+            "median_ms": 1.9445,
+            "nodes": 14265.0,
+            "objects": 45971.0,
+            "orphans": 0.0,
+            "p95_ms": 2.726,
+            "p99_ms": 3.106,
+            "physics_ms": 0.041,
+            "primitives": 1711200,
+            "process_ms": 2.9810000000000003,
+            "rendered": 632,
+            "texture_bytes": 5644304384.0,
+            "video_bytes": 5985860144.0,
+            "viewport_cpu_ms": 0.777999997138977,
+            "viewport_gpu_ms": 1.8960000276565552
+          },
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 472.4000283440017,
+            "mean_ms": 2.11685,
+            "median_ms": 1.963,
+            "nodes": 14265.0,
+            "objects": 45971.0,
+            "orphans": 0.0,
+            "p95_ms": 2.652,
+            "p99_ms": 2.876,
+            "physics_ms": 0.041999999999999996,
+            "primitives": 1711200,
+            "process_ms": 3.3400000000000003,
+            "rendered": 632,
+            "texture_bytes": 5644304384.0,
+            "video_bytes": 5985860144.0,
+            "viewport_cpu_ms": 0.800000011920929,
+            "viewport_gpu_ms": 1.8940000534057617
+          },
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 475.3146649097628,
+            "mean_ms": 2.1038694444444443,
+            "median_ms": 1.9435,
+            "nodes": 14265.0,
+            "objects": 45971.0,
+            "orphans": 0.0,
+            "p95_ms": 2.683,
+            "p99_ms": 3.244,
+            "physics_ms": 0.054,
+            "primitives": 1711200,
+            "process_ms": 3.858,
+            "rendered": 632,
+            "texture_bytes": 5644304384.0,
+            "video_bytes": 5985860144.0,
+            "viewport_cpu_ms": 0.7570000290870667,
+            "viewport_gpu_ms": 1.8960000276565552
+          },
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 492.6910649106792,
+            "mean_ms": 2.0296694444444445,
+            "median_ms": 1.936,
+            "nodes": 14265.0,
+            "objects": 45971.0,
+            "orphans": 0.0,
+            "p95_ms": 2.38,
+            "p99_ms": 2.612,
+            "physics_ms": 0.049,
+            "primitives": 1711200,
+            "process_ms": 3.684,
+            "rendered": 632,
+            "texture_bytes": 5644304384.0,
+            "video_bytes": 5985860144.0,
+            "viewport_cpu_ms": 0.7680000066757202,
+            "viewport_gpu_ms": 1.8930000066757202
+          }
+        ],
+        "sim_seconds": [],
+        "summary": {
+          "all_draw_calls": 1432.0,
+          "bodies": 0.0,
+          "draw_calls": 555,
+          "fps": 475.3147,
+          "mean_ms": 2.1039,
+          "median_ms": 1.9435,
+          "nodes": 14265.0,
+          "objects": 45971.0,
+          "orphans": 0.0,
+          "p95_ms": 2.652,
+          "p99_ms": 2.876,
+          "physics_ms": 0.049,
+          "primitives": 1711200,
+          "process_ms": 3.684,
+          "rendered": 632,
+          "texture_bytes": 5644304384.0,
+          "video_bytes": 5985860144.0,
+          "viewport_cpu_ms": 0.768,
+          "viewport_gpu_ms": 1.894
+        }
+      }
+    },
+    "repeated": {
+      "delta": {
+        "all_draw_calls": {
+          "baseline": 1432.0,
+          "candidate": 1822.0,
+          "delta": 390.0,
+          "percent": 27.23
+        },
+        "bodies": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "draw_calls": {
+          "baseline": 555.0,
+          "candidate": 748.0,
+          "delta": 193.0,
+          "percent": 34.77
+        },
+        "fps": {
+          "baseline": 401.7036,
+          "candidate": 371.2989,
+          "delta": -30.4047,
+          "percent": -7.57
+        },
+        "mean_ms": {
+          "baseline": 2.4896,
+          "candidate": 2.6933,
+          "delta": 0.2037,
+          "percent": 8.18
+        },
+        "median_ms": {
+          "baseline": 2.2557,
+          "candidate": 2.5248,
+          "delta": 0.2691,
+          "percent": 11.93
+        },
+        "nodes": {
+          "baseline": 14265.0,
+          "candidate": 14583.0,
+          "delta": 318.0,
+          "percent": 2.23
+        },
+        "objects": {
+          "baseline": 46065.0,
+          "candidate": 47513.5,
+          "delta": 1448.5,
+          "percent": 3.14
+        },
+        "orphans": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "p95_ms": {
+          "baseline": 4.2285,
+          "candidate": 4.006,
+          "delta": -0.2225,
+          "percent": -5.26
+        },
+        "p99_ms": {
+          "baseline": 4.966,
+          "candidate": 4.968,
+          "delta": 0.002,
+          "percent": 0.04
+        },
+        "physics_ms": {
+          "baseline": 2.7425,
+          "candidate": 2.5245,
+          "delta": -0.218,
+          "percent": -7.95
+        },
+        "primitives": {
+          "baseline": 1711200.0,
+          "candidate": 2162128.0,
+          "delta": 450928.0,
+          "percent": 26.35
+        },
+        "process_ms": {
+          "baseline": 4.9115,
+          "candidate": 5.0065,
+          "delta": 0.095,
+          "percent": 1.93
+        },
+        "rendered": {
+          "baseline": 632.0,
+          "candidate": 826.0,
+          "delta": 194.0,
+          "percent": 30.7
+        },
+        "texture_bytes": {
+          "baseline": 5644451840.0,
+          "candidate": 6261287936.0,
+          "delta": 616836096.0,
+          "percent": 10.93
+        },
+        "video_bytes": {
+          "baseline": 5994002992.0,
+          "candidate": 6668205840.0,
+          "delta": 674202848.0,
+          "percent": 11.25
+        },
+        "viewport_cpu_ms": {
+          "baseline": 0.56,
+          "candidate": 0.6825,
+          "delta": 0.1225,
+          "percent": 21.87
+        },
+        "viewport_gpu_ms": {
+          "baseline": 1.947,
+          "candidate": 2.172,
+          "delta": 0.225,
+          "percent": 11.56
+        }
+      },
+      "israel": {
+        "il_troops": 32,
+        "il_vehicles": [
+          "Israel_Merkava",
+          "Israel_Namer_IFV",
+          "Israel_Eitan",
+          "Israel_Machbet",
+          "Israel_M113",
+          "Israel_D9",
+          "Israel_Merkava",
+          "Israel_Eitan"
+        ],
+        "mod": "israel",
+        "rounds": [
+          {
+            "all_draw_calls": 1822.0,
+            "bodies": 0.0,
+            "draw_calls": 748,
+            "fps": 310.1686464472896,
+            "mean_ms": 3.2240525,
+            "median_ms": 2.9725,
+            "nodes": 14583.0,
+            "objects": 47490.0,
+            "orphans": 0.0,
+            "p95_ms": 5.431,
+            "p99_ms": 6.159,
+            "physics_ms": 3.5149999999999997,
+            "primitives": 2162128,
+            "process_ms": 6.381,
+            "rendered": 826,
+            "texture_bytes": 6261287936.0,
+            "video_bytes": 6668205840.0,
+            "viewport_cpu_ms": 0.8740000128746033,
+            "viewport_gpu_ms": 2.171999931335449
+          },
+          {
+            "all_draw_calls": 1822.0,
+            "bodies": 0.0,
+            "draw_calls": 748,
+            "fps": 376.1256146715318,
+            "mean_ms": 2.65868625,
+            "median_ms": 2.469,
+            "nodes": 14583.0,
+            "objects": 47501.0,
+            "orphans": 0.0,
+            "p95_ms": 3.896,
+            "p99_ms": 4.924,
+            "physics_ms": 2.662,
+            "primitives": 2162128,
+            "process_ms": 5.032,
+            "rendered": 826,
+            "texture_bytes": 6261287936.0,
+            "video_bytes": 6668205840.0,
+            "viewport_cpu_ms": 0.6840000152587891,
+            "viewport_gpu_ms": 2.1760001182556152
+          },
+          {
+            "all_draw_calls": 1822.0,
+            "bodies": 0.0,
+            "draw_calls": 748,
+            "fps": 372.42075351891054,
+            "mean_ms": 2.6851350000000003,
+            "median_ms": 2.5315,
+            "nodes": 14583.0,
+            "objects": 47506.0,
+            "orphans": 0.0,
+            "p95_ms": 4.058,
+            "p99_ms": 4.887,
+            "physics_ms": 2.297,
+            "primitives": 2162128,
+            "process_ms": 3.597,
+            "rendered": 826,
+            "texture_bytes": 6261287936.0,
+            "video_bytes": 6668205840.0,
+            "viewport_cpu_ms": 0.6809999942779541,
+            "viewport_gpu_ms": 2.1640000343322754
+          },
+          {
+            "all_draw_calls": 1822.0,
+            "bodies": 0.0,
+            "draw_calls": 748,
+            "fps": 370.1770556857345,
+            "mean_ms": 2.7014099999999996,
+            "median_ms": 2.518,
+            "nodes": 14583.0,
+            "objects": 47510.0,
+            "orphans": 0.0,
+            "p95_ms": 3.868,
+            "p99_ms": 5.012,
+            "physics_ms": 2.0349999999999997,
+            "primitives": 2162128,
+            "process_ms": 4.737,
+            "rendered": 826,
+            "texture_bytes": 6261287936.0,
+            "video_bytes": 6668205840.0,
+            "viewport_cpu_ms": 0.6959999799728394,
+            "viewport_gpu_ms": 2.171999931335449
+          },
+          {
+            "all_draw_calls": 1822.0,
+            "bodies": 0.0,
+            "draw_calls": 748,
+            "fps": 349.4621777085066,
+            "mean_ms": 2.8615399999999998,
+            "median_ms": 2.654,
+            "nodes": 14583.0,
+            "objects": 47517.0,
+            "orphans": 0.0,
+            "p95_ms": 4.443,
+            "p99_ms": 5.732,
+            "physics_ms": 3.214,
+            "primitives": 2162128,
+            "process_ms": 5.934,
+            "rendered": 826,
+            "texture_bytes": 6261287936.0,
+            "video_bytes": 6668205840.0,
+            "viewport_cpu_ms": 0.7409999966621399,
+            "viewport_gpu_ms": 2.177000045776367
+          },
+          {
+            "all_draw_calls": 1822.0,
+            "bodies": 0.0,
+            "draw_calls": 748,
+            "fps": 379.8066309490181,
+            "mean_ms": 2.63291875,
+            "median_ms": 2.469,
+            "nodes": 14583.0,
+            "objects": 47518.0,
+            "orphans": 0.0,
+            "p95_ms": 3.847,
+            "p99_ms": 4.425,
+            "physics_ms": 2.387,
+            "primitives": 2162128,
+            "process_ms": 5.061999999999999,
+            "rendered": 826,
+            "texture_bytes": 6261287936.0,
+            "video_bytes": 6668205840.0,
+            "viewport_cpu_ms": 0.6779999732971191,
+            "viewport_gpu_ms": 2.1659998893737793
+          },
+          {
+            "all_draw_calls": 1822.0,
+            "bodies": 0.0,
+            "draw_calls": 748,
+            "fps": 355.1459538887372,
+            "mean_ms": 2.81574375,
+            "median_ms": 2.5785,
+            "nodes": 14583.0,
+            "objects": 47518.0,
+            "orphans": 0.0,
+            "p95_ms": 4.692,
+            "p99_ms": 5.426,
+            "physics_ms": 2.8449999999999998,
+            "primitives": 2162128,
+            "process_ms": 4.981,
+            "rendered": 826,
+            "texture_bytes": 6261287936.0,
+            "video_bytes": 6668205840.0,
+            "viewport_cpu_ms": 0.6809999942779541,
+            "viewport_gpu_ms": 2.1640000343322754
+          },
+          {
+            "all_draw_calls": 1822.0,
+            "bodies": 0.0,
+            "draw_calls": 748,
+            "fps": 377.3403355121593,
+            "mean_ms": 2.6501275,
+            "median_ms": 2.503,
+            "nodes": 14583.0,
+            "objects": 47518.0,
+            "orphans": 0.0,
+            "p95_ms": 3.954,
+            "p99_ms": 4.574,
+            "physics_ms": 2.331,
+            "primitives": 2162128,
+            "process_ms": 3.5869999999999997,
+            "rendered": 826,
+            "texture_bytes": 6261287936.0,
+            "video_bytes": 6668205840.0,
+            "viewport_cpu_ms": 0.6740000247955322,
+            "viewport_gpu_ms": 2.180999994277954
+          }
+        ],
+        "sim_seconds": [
+          2.567,
+          2.133,
+          2.133,
+          2.167,
+          2.3,
+          2.1,
+          2.267,
+          2.1
+        ],
+        "summary": {
+          "all_draw_calls": 1822.0,
+          "bodies": 0.0,
+          "draw_calls": 748.0,
+          "fps": 371.2989,
+          "mean_ms": 2.6933,
+          "median_ms": 2.5248,
+          "nodes": 14583.0,
+          "objects": 47513.5,
+          "orphans": 0.0,
+          "p95_ms": 4.006,
+          "p99_ms": 4.968,
+          "physics_ms": 2.5245,
+          "primitives": 2162128.0,
+          "process_ms": 5.0065,
+          "rendered": 826.0,
+          "texture_bytes": 6261287936.0,
+          "video_bytes": 6668205840.0,
+          "viewport_cpu_ms": 0.6825,
+          "viewport_gpu_ms": 2.172
+        }
+      },
+      "protocol": {
+        "bridge": "28381047a96af40911da332d0071243be70f6bef27fe308d7c10523bb717852a",
+        "conditions": {
+          "camera": {
+            "current": true,
+            "far": 177.87669372558594,
+            "fov": 75.0,
+            "near": 8.0,
+            "position": [
+              36.91499328613281,
+              36.91446304321289,
+              36.91499328613281
+            ],
+            "projection": 1,
+            "rotation": [
+              -0.6154729127883911,
+              0.7853981852531433,
+              0.0
+            ],
+            "size": 48.0
+          },
+          "cap": 0,
+          "fixture": {
+            "flag": 505664,
+            "fx": 4782,
+            "graphics": 4,
+            "layout": 0,
+            "map": 451206,
+            "mode": 7,
+            "paused": false,
+            "positions": [
+              [
+                0,
+                "(-5.6, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(-4.0, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(-2.4, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(-0.8, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(0.8, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(2.4, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(4.0, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(5.6, 0.0, 7.0)"
+              ],
+              [
+                0,
+                "(-5.6, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(-4.0, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(-2.4, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(-0.8, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(0.8, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(2.4, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(4.0, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(5.6, 0.0, 9.0)"
+              ],
+              [
+                0,
+                "(-5.6, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(-4.0, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(-2.4, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(-0.8, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(0.8, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(2.4, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(4.0, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(5.6, 0.0, 11.0)"
+              ],
+              [
+                0,
+                "(-5.6, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(-4.0, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(-2.4, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(-0.8, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(0.8, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(2.4, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(4.0, 0.0, 13.0)"
+              ],
+              [
+                0,
+                "(5.6, 0.0, 13.0)"
+              ],
+              [
+                0,
+                7,
+                "(-12.0, 0.0, -12.0)"
+              ],
+              [
+                0,
+                9,
+                "(-4.0, 0.0, -12.0)"
+              ],
+              [
+                0,
+                19,
+                "(4.0, 0.0, -12.0)"
+              ],
+              [
+                0,
+                13,
+                "(12.0, 0.0, -12.0)"
+              ],
+              [
+                0,
+                1,
+                "(-12.0, 0.0, -2.0)"
+              ],
+              [
+                0,
+                24,
+                "(-4.0, 0.0, -2.0)"
+              ],
+              [
+                0,
+                7,
+                "(4.0, 0.0, -2.0)"
+              ],
+              [
+                0,
+                19,
+                "(12.0, 0.0, -2.0)"
+              ]
+            ],
+            "style": 1,
+            "team": 0,
+            "west": true
+          },
+          "hz": 30,
+          "match": true,
+          "msaa": 1,
+          "scale": 0.635410726070404,
+          "scope": "game",
+          "size": [
+            3440,
+            1440
+          ],
+          "soldiers": 32,
+          "vehicles": 8,
+          "vsync": 1
+        },
+        "engine": "4.7.1-stable (defilade_mt8a)",
+        "fixture": "45ba5cfd895f012524005cc66b76a3b05ac5904fe7c6c45a0fb32090d414ac34",
+        "game": "0.1.261",
+        "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+        "protocol": "forced-draw-v1",
+        "renderer": "forward_plus",
+        "sdk": "1.1.3",
+        "settings": {
+          "frames": 800,
+          "rounds": 8,
+          "scope": "game",
+          "warmup": 200
+        },
+        "sync": true
+      },
+      "west": {
+        "il_troops": 0,
+        "il_vehicles": [],
+        "mod": null,
+        "rounds": [
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 365.9362731128781,
+            "mean_ms": 2.7327162499999997,
+            "median_ms": 2.2285,
+            "nodes": 14265.0,
+            "objects": 46049.0,
+            "orphans": 0.0,
+            "p95_ms": 4.569,
+            "p99_ms": 4.995,
+            "physics_ms": 2.722,
+            "primitives": 1711200,
+            "process_ms": 5.859,
+            "rendered": 632,
+            "texture_bytes": 5644451840.0,
+            "video_bytes": 5994002992.0,
+            "viewport_cpu_ms": 0.5460000038146973,
+            "viewport_gpu_ms": 1.9470000267028809
+          },
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 434.20916941213505,
+            "mean_ms": 2.3030375,
+            "median_ms": 2.0955,
+            "nodes": 14265.0,
+            "objects": 46057.0,
+            "orphans": 0.0,
+            "p95_ms": 3.511,
+            "p99_ms": 4.32,
+            "physics_ms": 2.52,
+            "primitives": 1711200,
+            "process_ms": 4.167,
+            "rendered": 632,
+            "texture_bytes": 5644451840.0,
+            "video_bytes": 5994002992.0,
+            "viewport_cpu_ms": 0.5270000100135803,
+            "viewport_gpu_ms": 1.9470000267028809
+          },
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 406.93022520027324,
+            "mean_ms": 2.45742375,
+            "median_ms": 2.0935,
+            "nodes": 14265.0,
+            "objects": 46058.0,
+            "orphans": 0.0,
+            "p95_ms": 4.273,
+            "p99_ms": 4.916,
+            "physics_ms": 2.4659999999999997,
+            "primitives": 1711200,
+            "process_ms": 4.91,
+            "rendered": 632,
+            "texture_bytes": 5644451840.0,
+            "video_bytes": 5994002992.0,
+            "viewport_cpu_ms": 0.5419999957084656,
+            "viewport_gpu_ms": 1.940000057220459
+          },
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 416.7936584844861,
+            "mean_ms": 2.39926875,
+            "median_ms": 2.219,
+            "nodes": 14265.0,
+            "objects": 46059.0,
+            "orphans": 0.0,
+            "p95_ms": 3.738,
+            "p99_ms": 4.937,
+            "physics_ms": 3.113,
+            "primitives": 1711200,
+            "process_ms": 4.913,
+            "rendered": 632,
+            "texture_bytes": 5644451840.0,
+            "video_bytes": 5994002992.0,
+            "viewport_cpu_ms": 0.5580000281333923,
+            "viewport_gpu_ms": 1.9429999589920044
+          },
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 357.89043273874313,
+            "mean_ms": 2.79415125,
+            "median_ms": 2.343,
+            "nodes": 14265.0,
+            "objects": 46071.0,
+            "orphans": 0.0,
+            "p95_ms": 4.951,
+            "p99_ms": 5.687,
+            "physics_ms": 3.346,
+            "primitives": 1711200,
+            "process_ms": 5.802,
+            "rendered": 632,
+            "texture_bytes": 5644451840.0,
+            "video_bytes": 5994002992.0,
+            "viewport_cpu_ms": 0.5619999766349792,
+            "viewport_gpu_ms": 1.9479999542236328
+          },
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 397.7845390099839,
+            "mean_ms": 2.51392375,
+            "median_ms": 2.3405,
+            "nodes": 14265.0,
+            "objects": 46075.0,
+            "orphans": 0.0,
+            "p95_ms": 4.184,
+            "p99_ms": 5.082,
+            "physics_ms": 2.8890000000000002,
+            "primitives": 1711200,
+            "process_ms": 3.9639999999999995,
+            "rendered": 632,
+            "texture_bytes": 5644451840.0,
+            "video_bytes": 5994002992.0,
+            "viewport_cpu_ms": 0.7459999918937683,
+            "viewport_gpu_ms": 1.9500000476837158
+          },
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 405.622742455924,
+            "mean_ms": 2.4653449999999997,
+            "median_ms": 2.283,
+            "nodes": 14265.0,
+            "objects": 46076.0,
+            "orphans": 0.0,
+            "p95_ms": 4.03,
+            "p99_ms": 4.764,
+            "physics_ms": 2.7529999999999997,
+            "primitives": 1711200,
+            "process_ms": 4.207,
+            "rendered": 632,
+            "texture_bytes": 5644451840.0,
+            "video_bytes": 5994002992.0,
+            "viewport_cpu_ms": 0.5830000042915344,
+            "viewport_gpu_ms": 1.9459999799728394
+          },
+          {
+            "all_draw_calls": 1432.0,
+            "bodies": 0.0,
+            "draw_calls": 555,
+            "fps": 381.5839933146484,
+            "mean_ms": 2.620655,
+            "median_ms": 2.488,
+            "nodes": 14265.0,
+            "objects": 46076.0,
+            "orphans": 0.0,
+            "p95_ms": 4.293,
+            "p99_ms": 5.303,
+            "physics_ms": 2.732,
+            "primitives": 1711200,
+            "process_ms": 4.9959999999999996,
+            "rendered": 632,
+            "texture_bytes": 5644451840.0,
+            "video_bytes": 5994002992.0,
+            "viewport_cpu_ms": 0.6359999775886536,
+            "viewport_gpu_ms": 1.9479999542236328
+          }
+        ],
+        "sim_seconds": [
+          2.167,
+          1.833,
+          1.967,
+          1.933,
+          2.233,
+          2.033,
+          1.967,
+          2.1
+        ],
+        "summary": {
+          "all_draw_calls": 1432.0,
+          "bodies": 0.0,
+          "draw_calls": 555.0,
+          "fps": 401.7036,
+          "mean_ms": 2.4896,
+          "median_ms": 2.2557,
+          "nodes": 14265.0,
+          "objects": 46065.0,
+          "orphans": 0.0,
+          "p95_ms": 4.2285,
+          "p99_ms": 4.966,
+          "physics_ms": 2.7425,
+          "primitives": 1711200.0,
+          "process_ms": 4.9115,
+          "rendered": 632.0,
+          "texture_bytes": 5644451840.0,
+          "video_bytes": 5994002992.0,
+          "viewport_cpu_ms": 0.56,
+          "viewport_gpu_ms": 1.947
+        }
+      }
+    }
+  },
+  "trials": {
+    "batch07": {
+      "changed": 0.0,
+      "metrics": {
+        "all_draw_calls": {
+          "baseline": 1849.0,
+          "candidate": 1858.0,
+          "delta": 9.0,
+          "percent": 0.49
+        },
+        "bodies": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "draw_calls": {
+          "baseline": 27,
+          "candidate": 36,
+          "delta": 9,
+          "percent": 33.33
+        },
+        "fps": {
+          "baseline": 337.1601,
+          "candidate": 262.1765,
+          "delta": -74.9836,
+          "percent": -22.24
+        },
+        "mean_ms": {
+          "baseline": 2.9659,
+          "candidate": 3.8142,
+          "delta": 0.8483,
+          "percent": 28.6
+        },
+        "median_ms": {
+          "baseline": 2.7015,
+          "candidate": 3.1855,
+          "delta": 0.484,
+          "percent": 17.92
+        },
+        "nodes": {
+          "baseline": 14948.0,
+          "candidate": 14632.0,
+          "delta": -316.0,
+          "percent": -2.11
+        },
+        "objects": {
+          "baseline": 47922.0,
+          "candidate": 47644.0,
+          "delta": -278.0,
+          "percent": -0.58
+        },
+        "orphans": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "p95_ms": {
+          "baseline": 5.191,
+          "candidate": 5.982,
+          "delta": 0.791,
+          "percent": 15.24
+        },
+        "p99_ms": {
+          "baseline": 5.509,
+          "candidate": 6.313,
+          "delta": 0.804,
+          "percent": 14.59
+        },
+        "physics_ms": {
+          "baseline": 3.938,
+          "candidate": 3.152,
+          "delta": -0.786,
+          "percent": -19.96
+        },
+        "primitives": {
+          "baseline": 505008,
+          "candidate": 505008,
+          "delta": 0,
+          "percent": 0.0
+        },
+        "process_ms": {
+          "baseline": 6.461,
+          "candidate": 6.918,
+          "delta": 0.457,
+          "percent": 7.07
+        },
+        "rendered": {
+          "baseline": 324,
+          "candidate": 36,
+          "delta": -288,
+          "percent": -88.89
+        },
+        "texture_bytes": {
+          "baseline": 6360905728.0,
+          "candidate": 6360905728.0,
+          "delta": 0.0,
+          "percent": 0.0
+        },
+        "video_bytes": {
+          "baseline": 6776472672.0,
+          "candidate": 6776488224.0,
+          "delta": 15552.0,
+          "percent": 0.0
+        },
+        "viewport_cpu_ms": {
+          "baseline": 0.066,
+          "candidate": 0.06,
+          "delta": -0.006,
+          "percent": -9.09
+        },
+        "viewport_gpu_ms": {
+          "baseline": 0.199,
+          "candidate": 0.201,
+          "delta": 0.002,
+          "percent": 1.01
+        }
+      },
+      "settings": {
+        "cell": 32.0,
+        "copies": 36,
+        "distances": [],
+        "sample": {
+          "frames": 200,
+          "rounds": 5,
+          "scope": "model",
+          "warmup": 45
+        }
+      },
+      "stats": {
+        "allocated": 36,
+        "cells": 4,
+        "groups": 36,
+        "instances": 36,
+        "levels": [
+          36
+        ],
+        "observer_z": 40.7858772277832
+      }
+    },
+    "center07": {
+      "changed": 0.0,
+      "metrics": {
+        "all_draw_calls": {
+          "baseline": 64.0,
+          "candidate": 46.0,
+          "delta": -18.0,
+          "percent": -28.12
+        },
+        "bodies": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "draw_calls": {
+          "baseline": 27,
+          "candidate": 9,
+          "delta": -18,
+          "percent": -66.67
+        },
+        "fps": {
+          "baseline": 760.4013,
+          "candidate": 785.8546,
+          "delta": 25.4533,
+          "percent": 3.35
+        },
+        "mean_ms": {
+          "baseline": 1.3151,
+          "candidate": 1.2725,
+          "delta": -0.0426,
+          "percent": -3.24
+        },
+        "median_ms": {
+          "baseline": 0.7705,
+          "candidate": 0.741,
+          "delta": -0.0295,
+          "percent": -3.83
+        },
+        "nodes": {
+          "baseline": 3843.0,
+          "candidate": 2414.0,
+          "delta": -1429.0,
+          "percent": -37.18
+        },
+        "objects": {
+          "baseline": 18217.0,
+          "candidate": 16798.0,
+          "delta": -1419.0,
+          "percent": -7.79
+        },
+        "orphans": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "p95_ms": {
+          "baseline": 3.956,
+          "candidate": 3.728,
+          "delta": -0.228,
+          "percent": -5.76
+        },
+        "p99_ms": {
+          "baseline": 8.493,
+          "candidate": 8.338,
+          "delta": -0.155,
+          "percent": -1.83
+        },
+        "physics_ms": {
+          "baseline": 0.133,
+          "candidate": 0.066,
+          "delta": -0.067,
+          "percent": -50.38
+        },
+        "primitives": {
+          "baseline": 2020032,
+          "candidate": 2020032,
+          "delta": 0,
+          "percent": 0.0
+        },
+        "process_ms": {
+          "baseline": 214.817,
+          "candidate": 19.928,
+          "delta": -194.889,
+          "percent": -90.72
+        },
+        "rendered": {
+          "baseline": 1296,
+          "candidate": 9,
+          "delta": -1287,
+          "percent": -99.31
+        },
+        "texture_bytes": {
+          "baseline": 3430564352.0,
+          "candidate": 3430564352.0,
+          "delta": 0.0,
+          "percent": 0.0
+        },
+        "video_bytes": {
+          "baseline": 3613992752.0,
+          "candidate": 3614054960.0,
+          "delta": 62208.0,
+          "percent": 0.0
+        },
+        "viewport_cpu_ms": {
+          "baseline": 0.141,
+          "candidate": 0.047,
+          "delta": -0.094,
+          "percent": -66.67
+        },
+        "viewport_gpu_ms": {
+          "baseline": 0.465,
+          "candidate": 0.448,
+          "delta": -0.017,
+          "percent": -3.66
+        }
+      },
+      "settings": {
+        "cell": 120.0,
+        "centered": true,
+        "copies": 144,
+        "distances": [],
+        "sample": {
+          "frames": 200,
+          "rounds": 5,
+          "scope": "model",
+          "warmup": 45
+        }
+      },
+      "stats": {
+        "allocated": 9,
+        "cells": 1,
+        "groups": 9,
+        "instances": 144,
+        "levels": [
+          144
+        ],
+        "observer_z": 81.5717544555664
+      }
+    },
+    "centerlod07": {
+      "changed": 0.036478678385416664,
+      "metrics": {
+        "all_draw_calls": {
+          "baseline": 64.0,
+          "candidate": 46.0,
+          "delta": -18.0,
+          "percent": -28.12
+        },
+        "bodies": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "draw_calls": {
+          "baseline": 27,
+          "candidate": 9,
+          "delta": -18,
+          "percent": -66.67
+        },
+        "fps": {
+          "baseline": 768.8936,
+          "candidate": 1022.8348,
+          "delta": 253.9412,
+          "percent": 33.03
+        },
+        "mean_ms": {
+          "baseline": 1.3006,
+          "candidate": 0.9777,
+          "delta": -0.3229,
+          "percent": -24.83
+        },
+        "median_ms": {
+          "baseline": 0.7655,
+          "candidate": 0.5715,
+          "delta": -0.194,
+          "percent": -25.34
+        },
+        "nodes": {
+          "baseline": 3843.0,
+          "candidate": 2434.0,
+          "delta": -1409.0,
+          "percent": -36.66
+        },
+        "objects": {
+          "baseline": 18263.0,
+          "candidate": 16882.0,
+          "delta": -1381.0,
+          "percent": -7.56
+        },
+        "orphans": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "p95_ms": {
+          "baseline": 3.834,
+          "candidate": 3.477,
+          "delta": -0.357,
+          "percent": -9.31
+        },
+        "p99_ms": {
+          "baseline": 8.564,
+          "candidate": 8.148,
+          "delta": -0.416,
+          "percent": -4.86
+        },
+        "physics_ms": {
+          "baseline": 0.103,
+          "candidate": 0.065,
+          "delta": -0.038,
+          "percent": -36.89
+        },
+        "primitives": {
+          "baseline": 2020032,
+          "candidate": 663264,
+          "delta": -1356768,
+          "percent": -67.17
+        },
+        "process_ms": {
+          "baseline": 498.6,
+          "candidate": 20.335,
+          "delta": -478.265,
+          "percent": -95.92
+        },
+        "rendered": {
+          "baseline": 1296,
+          "candidate": 9,
+          "delta": -1287,
+          "percent": -99.31
+        },
+        "texture_bytes": {
+          "baseline": 3514450432.0,
+          "candidate": 3514450432.0,
+          "delta": 0.0,
+          "percent": 0.0
+        },
+        "video_bytes": {
+          "baseline": 3690079456.0,
+          "candidate": 3690266080.0,
+          "delta": 186624.0,
+          "percent": 0.01
+        },
+        "viewport_cpu_ms": {
+          "baseline": 0.145,
+          "candidate": 0.046,
+          "delta": -0.099,
+          "percent": -68.28
+        },
+        "viewport_gpu_ms": {
+          "baseline": 0.465,
+          "candidate": 0.232,
+          "delta": -0.233,
+          "percent": -50.11
+        }
+      },
+      "settings": {
+        "cell": 120.0,
+        "centered": true,
+        "copies": 144,
+        "distances": [
+          35.0,
+          62.0
+        ],
+        "sample": {
+          "frames": 200,
+          "rounds": 5,
+          "scope": "model",
+          "warmup": 45
+        }
+      },
+      "stats": {
+        "allocated": 27,
+        "cells": 1,
+        "groups": 9,
+        "instances": 144,
+        "levels": [
+          0,
+          0,
+          144
+        ],
+        "observer_z": 81.5717544555664
+      }
+    },
+    "combined07": {
+      "changed": 0.008958604600694444,
+      "metrics": {
+        "all_draw_calls": {
+          "baseline": 1849.0,
+          "candidate": 1858.0,
+          "delta": 9.0,
+          "percent": 0.49
+        },
+        "bodies": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "draw_calls": {
+          "baseline": 27,
+          "candidate": 36,
+          "delta": 9,
+          "percent": 33.33
+        },
+        "fps": {
+          "baseline": 361.5074,
+          "candidate": 362.395,
+          "delta": 0.8876,
+          "percent": 0.25
+        },
+        "mean_ms": {
+          "baseline": 2.7662,
+          "candidate": 2.7594,
+          "delta": -0.0068,
+          "percent": -0.25
+        },
+        "median_ms": {
+          "baseline": 2.6125,
+          "candidate": 2.5725,
+          "delta": -0.04,
+          "percent": -1.53
+        },
+        "nodes": {
+          "baseline": 14948.0,
+          "candidate": 14712.0,
+          "delta": -236.0,
+          "percent": -1.58
+        },
+        "objects": {
+          "baseline": 47969.0,
+          "candidate": 47843.0,
+          "delta": -126.0,
+          "percent": -0.26
+        },
+        "orphans": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "p95_ms": {
+          "baseline": 4.052,
+          "candidate": 4.1,
+          "delta": 0.048,
+          "percent": 1.18
+        },
+        "p99_ms": {
+          "baseline": 4.776,
+          "candidate": 4.766,
+          "delta": -0.01,
+          "percent": -0.21
+        },
+        "physics_ms": {
+          "baseline": 2.474,
+          "candidate": 2.765,
+          "delta": 0.291,
+          "percent": 11.76
+        },
+        "primitives": {
+          "baseline": 505008,
+          "candidate": 408078,
+          "delta": -96930,
+          "percent": -19.19
+        },
+        "process_ms": {
+          "baseline": 3.701,
+          "candidate": 4.393,
+          "delta": 0.692,
+          "percent": 18.7
+        },
+        "rendered": {
+          "baseline": 324,
+          "candidate": 36,
+          "delta": -288,
+          "percent": -88.89
+        },
+        "texture_bytes": {
+          "baseline": 6444791808.0,
+          "candidate": 6444791808.0,
+          "delta": 0.0,
+          "percent": 0.0
+        },
+        "video_bytes": {
+          "baseline": 6860931600.0,
+          "candidate": 6860978256.0,
+          "delta": 46656.0,
+          "percent": 0.0
+        },
+        "viewport_cpu_ms": {
+          "baseline": 0.065,
+          "candidate": 0.055,
+          "delta": -0.01,
+          "percent": -15.38
+        },
+        "viewport_gpu_ms": {
+          "baseline": 0.199,
+          "candidate": 0.188,
+          "delta": -0.011,
+          "percent": -5.53
+        }
+      },
+      "settings": {
+        "cell": 32.0,
+        "copies": 36,
+        "distances": [
+          35.0,
+          62.0
+        ],
+        "sample": {
+          "frames": 200,
+          "rounds": 5,
+          "scope": "model",
+          "warmup": 45
+        }
+      },
+      "stats": {
+        "allocated": 108,
+        "cells": 4,
+        "groups": 36,
+        "instances": 36,
+        "levels": [
+          18,
+          18,
+          0
+        ],
+        "observer_z": 40.7858772277832
+      }
+    },
+    "many07": {
+      "changed": 6.781684027777777e-06,
+      "metrics": {
+        "all_draw_calls": {
+          "baseline": 1849.0,
+          "candidate": 1858.0,
+          "delta": 9.0,
+          "percent": 0.49
+        },
+        "bodies": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "draw_calls": {
+          "baseline": 27,
+          "candidate": 36,
+          "delta": 9,
+          "percent": 33.33
+        },
+        "fps": {
+          "baseline": 324.4183,
+          "candidate": 328.1664,
+          "delta": 3.7481,
+          "percent": 1.16
+        },
+        "mean_ms": {
+          "baseline": 3.0824,
+          "candidate": 3.0472,
+          "delta": -0.0352,
+          "percent": -1.14
+        },
+        "median_ms": {
+          "baseline": 2.919,
+          "candidate": 2.9065,
+          "delta": -0.0125,
+          "percent": -0.43
+        },
+        "nodes": {
+          "baseline": 16028.0,
+          "candidate": 14632.0,
+          "delta": -1396.0,
+          "percent": -8.71
+        },
+        "objects": {
+          "baseline": 49014.0,
+          "candidate": 47652.0,
+          "delta": -1362.0,
+          "percent": -2.78
+        },
+        "orphans": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "p95_ms": {
+          "baseline": 4.221,
+          "candidate": 4.11,
+          "delta": -0.111,
+          "percent": -2.63
+        },
+        "p99_ms": {
+          "baseline": 4.824,
+          "candidate": 4.788,
+          "delta": -0.036,
+          "percent": -0.75
+        },
+        "physics_ms": {
+          "baseline": 2.291,
+          "candidate": 2.615,
+          "delta": 0.324,
+          "percent": 14.14
+        },
+        "primitives": {
+          "baseline": 2020032,
+          "candidate": 2020032,
+          "delta": 0,
+          "percent": 0.0
+        },
+        "process_ms": {
+          "baseline": 4.293,
+          "candidate": 4.325,
+          "delta": 0.032,
+          "percent": 0.75
+        },
+        "rendered": {
+          "baseline": 1296,
+          "candidate": 36,
+          "delta": -1260,
+          "percent": -97.22
+        },
+        "texture_bytes": {
+          "baseline": 6360905728.0,
+          "candidate": 6360905728.0,
+          "delta": 0.0,
+          "percent": 0.0
+        },
+        "video_bytes": {
+          "baseline": 6776456288.0,
+          "candidate": 6776518496.0,
+          "delta": 62208.0,
+          "percent": 0.0
+        },
+        "viewport_cpu_ms": {
+          "baseline": 0.151,
+          "candidate": 0.054,
+          "delta": -0.097,
+          "percent": -64.24
+        },
+        "viewport_gpu_ms": {
+          "baseline": 0.467,
+          "candidate": 0.448,
+          "delta": -0.019,
+          "percent": -4.07
+        }
+      },
+      "settings": {
+        "cell": 96.0,
+        "copies": 144,
+        "distances": [],
+        "sample": {
+          "frames": 200,
+          "rounds": 5,
+          "scope": "model",
+          "warmup": 45
+        }
+      },
+      "stats": {
+        "allocated": 36,
+        "cells": 4,
+        "groups": 36,
+        "instances": 144,
+        "levels": [
+          144
+        ],
+        "observer_z": 81.5717544555664
+      }
+    },
+    "manylod07": {
+      "changed": 0.02764892578125,
+      "metrics": {
+        "all_draw_calls": {
+          "baseline": 1849.0,
+          "candidate": 1858.0,
+          "delta": 9.0,
+          "percent": 0.49
+        },
+        "bodies": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "draw_calls": {
+          "baseline": 27,
+          "candidate": 36,
+          "delta": 9,
+          "percent": 33.33
+        },
+        "fps": {
+          "baseline": 326.026,
+          "candidate": 347.5565,
+          "delta": 21.5305,
+          "percent": 6.6
+        },
+        "mean_ms": {
+          "baseline": 3.0672,
+          "candidate": 2.8772,
+          "delta": -0.19,
+          "percent": -6.19
+        },
+        "median_ms": {
+          "baseline": 2.926,
+          "candidate": 2.741,
+          "delta": -0.185,
+          "percent": -6.32
+        },
+        "nodes": {
+          "baseline": 16028.0,
+          "candidate": 14712.0,
+          "delta": -1316.0,
+          "percent": -8.21
+        },
+        "objects": {
+          "baseline": 49063.0,
+          "candidate": 47853.0,
+          "delta": -1210.0,
+          "percent": -2.47
+        },
+        "orphans": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "delta": 0.0,
+          "percent": null
+        },
+        "p95_ms": {
+          "baseline": 4.217,
+          "candidate": 3.957,
+          "delta": -0.26,
+          "percent": -6.17
+        },
+        "p99_ms": {
+          "baseline": 4.675,
+          "candidate": 4.75,
+          "delta": 0.075,
+          "percent": 1.6
+        },
+        "physics_ms": {
+          "baseline": 2.836,
+          "candidate": 2.217,
+          "delta": -0.619,
+          "percent": -21.83
+        },
+        "primitives": {
+          "baseline": 2020032,
+          "candidate": 953928,
+          "delta": -1066104,
+          "percent": -52.78
+        },
+        "process_ms": {
+          "baseline": 4.371,
+          "candidate": 4.32,
+          "delta": -0.051,
+          "percent": -1.17
+        },
+        "rendered": {
+          "baseline": 1296,
+          "candidate": 36,
+          "delta": -1260,
+          "percent": -97.22
+        },
+        "texture_bytes": {
+          "baseline": 6444791808.0,
+          "candidate": 6444791808.0,
+          "delta": 0.0,
+          "percent": 0.0
+        },
+        "video_bytes": {
+          "baseline": 6860931600.0,
+          "candidate": 6861118224.0,
+          "delta": 186624.0,
+          "percent": 0.0
+        },
+        "viewport_cpu_ms": {
+          "baseline": 0.149,
+          "candidate": 0.055,
+          "delta": -0.094,
+          "percent": -63.09
+        },
+        "viewport_gpu_ms": {
+          "baseline": 0.467,
+          "candidate": 0.295,
+          "delta": -0.172,
+          "percent": -36.83
+        }
+      },
+      "settings": {
+        "cell": 96.0,
+        "copies": 144,
+        "distances": [
+          35.0,
+          62.0
+        ],
+        "sample": {
+          "frames": 200,
+          "rounds": 5,
+          "scope": "model",
+          "warmup": 45
+        }
+      },
+      "stats": {
+        "allocated": 108,
+        "cells": 4,
+        "groups": 36,
+        "instances": 144,
+        "levels": [
+          0,
+          72,
+          72
+        ],
+        "observer_z": 81.5717544555664
+      }
+    }
+  }
+}

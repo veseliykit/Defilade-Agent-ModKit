@@ -1,0 +1,34 @@
+{
+  "distinct_clips": 6,
+  "elapsed_seconds": 44.427,
+  "issues": [
+    "godot.shutdown"
+  ],
+  "metrics": {
+    "adapter_checks": 12,
+    "clips": 12,
+    "display": "Windows",
+    "engine": "4.7.1-stable (defilade_mt8a)",
+    "errors": 0,
+    "game": "0.1.261",
+    "game_ms": 39420.7,
+    "game_runs": 1,
+    "markers": 10,
+    "models": 12,
+    "moving": 1578,
+    "pack_copied": false,
+    "processed": 18,
+    "rendered_views": 0,
+    "samples": 108,
+    "staging_ms": 1319.42,
+    "travel_checks": 24,
+    "triangles": 838264
+  },
+  "signed_driver_jobs": 6,
+  "source_bytes": 545881227,
+  "source_files": 104,
+  "source_unchanged": true,
+  "tokens_full_json": 106828,
+  "tokens_stdout": 248,
+  "unique_triangles": 474728
+}

@@ -1,0 +1,7 @@
+{
+  "id": "lab_unit",
+  "name": "Rotary fixture",
+  "version": "1.0.0",
+  "entry": "main.gd",
+  "depends": []
+}

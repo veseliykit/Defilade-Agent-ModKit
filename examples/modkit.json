@@ -1,0 +1,80 @@
+{
+  "adapter": "defiladese",
+  "mod": "mods/lab_unit",
+  "files": [
+    "mod.json",
+    "main.gd",
+    "table.glb"
+  ],
+  "profiles": {
+    "rotor": {
+      "required": [
+        "Stand",
+        "Rotor",
+        "Stop"
+      ],
+      "fixed": [
+        "Stand",
+        "Stop"
+      ],
+      "moving": [
+        "Rotor"
+      ],
+      "targets": [
+        "Rotor"
+      ],
+      "parents": {
+        "Rotor": "Stand"
+      },
+      "roles": {
+        "swivel": "Rotor"
+      },
+      "pairs": [
+        {
+          "a": "Rotor",
+          "b": "Stop",
+          "min_gap": 0.1
+        }
+      ],
+      "mounts": [
+        {
+          "object": "Rotor",
+          "base": "Stand",
+          "offset": [
+            0,
+            0,
+            0.5
+          ],
+          "tolerance": 0.001
+        }
+      ],
+      "loop": true,
+      "max_triangles": 48,
+      "samples": 5
+    }
+  },
+  "assets": {
+    "table.glb": "rotor"
+  },
+  "dependencies": {
+    "main.gd": [
+      "table.glb"
+    ]
+  },
+  "generated": {
+    "table.glb": [
+      "static.glb",
+      "bake.json"
+    ]
+  },
+  "units": {
+    "lab_unit": [
+      "table.glb"
+    ]
+  },
+  "factions": {
+    "demo": [
+      "lab_unit"
+    ]
+  }
+}

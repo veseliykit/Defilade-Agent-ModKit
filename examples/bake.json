@@ -1,0 +1,53 @@
+{
+  "required": [
+    "Stand",
+    "Rotor",
+    "Stop"
+  ],
+  "fixed": [
+    "Stand",
+    "Stop"
+  ],
+  "moving": [
+    "Rotor"
+  ],
+  "targets": [
+    "Rotor"
+  ],
+  "parents": {
+    "Rotor": "Stand"
+  },
+  "roles": {
+    "swivel": "Rotor"
+  },
+  "pairs": [
+    {
+      "a": "Rotor",
+      "b": "Stop",
+      "min_gap": 0.1
+    }
+  ],
+  "mounts": [
+    {
+      "object": "Rotor",
+      "base": "Stand",
+      "offset": [
+        0,
+        0,
+        0.5
+      ],
+      "tolerance": 0.001
+    }
+  ],
+  "loop": true,
+  "max_triangles": 48,
+  "samples": 5,
+  "bake": [
+    {
+      "object": "Rotor",
+      "frames": 30,
+      "axis": "Z",
+      "sweep_deg": 55
+    }
+  ]
+}

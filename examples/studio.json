@@ -1,0 +1,18 @@
+{
+  "steps": [
+    {"op":"duplicate","object":"Stop","name":"Indicator"},
+    {"op":"transform","object":"Indicator","scale":[0.05,0.05,0.05]},
+    {"op":"attach","object":"Indicator","base":"Rotor","offset":[0.32,0,0.2]},
+    {"op":"material","object":"Indicator","color":[0.04,0.32,0.9],"roughness":0.55},
+    {"op":"socket","object":"Rotor","name":"Locator","offset":[0.4,0,0.2]}
+  ],
+  "profile":{
+    "bake":[{"object":"Rotor","axis":"Z","frames":30,"sweep_deg":55}],
+    "parents":{"Indicator":"Rotor","Locator":"Rotor"},
+    "moving":["Rotor","Indicator"], "fixed":["Stand","Stop"], "loop":true,
+    "mounts":[{"base":"Rotor","object":"Indicator","offset":[0.32,0,0.2],"tolerance":0.001}],
+    "samples":5
+  },
+  "views":["hero","right"],"frames":[0,8],"size":256,"samples":4,
+  "exports":["glb","blend"]
+}

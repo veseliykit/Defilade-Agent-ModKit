@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "delta": [
+      "project",
+      "validate",
+      "--changed-only"
+    ],
+    "animation": [
+      "animation",
+      "validate",
+      "mods/lab_unit/table.glb",
+      "--profile",
+      "rotor"
+    ],
+    "placement": [
+      "optimize",
+      "audit",
+      "mods/lab_unit/table.glb",
+      "--budget",
+      "48"
+    ],
+    "source": [
+      "asset",
+      "inspect",
+      "static.glb"
+    ]
+  }
+}
