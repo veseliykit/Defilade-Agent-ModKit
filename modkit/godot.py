@@ -193,6 +193,7 @@ def stage(game,pack,host,mod,adapter,jobs,nonce):
     shutil.copyfile(Path(__file__).with_name("runtime.gd"),bridge/"main.gd")
     if adapter:
         shutil.copyfile(adapter,bridge/"adapter.gd")
+        shutil.copyfile(Path(__file__).with_name("checks.gd"),bridge/"checks.gd")
     staged = []
     for job in jobs:
         path = Path(job["source"])
@@ -343,7 +344,7 @@ def process(root,args,inventory=False):
         host = Path(tmp)
         bridge = stage(game,pack,host,(mid,folder),adapter,jobs,nonce)
         if inventory:
-            save(bridge/"request.json",dict(nonce=nonce,jobs=[],inventory=True))
+            save(bridge/"request.json",dict(nonce=nonce,jobs=[],inventory=True,resources=getattr(args,"script",[])))
         staged = time.perf_counter()
         try:
             proc = launch(host,args,mid)

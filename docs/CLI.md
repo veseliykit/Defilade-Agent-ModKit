@@ -1,8 +1,10 @@
 # Command and JSON reference
 
+[0.9 command guide](TOOLKIT-0.9.md) covers `engine learn`, `engine explain`, `engine snapshot --script`, `project map`, `scenario plan`, `scenario run` and `scenario replay`.
+
 ## Command surface
 
-[Impact and reusable checks](IMPACT.md) explains the 0.8 commands. Add `--brief` to opt into [compact JSON](brief.schema.json). The default output schema remains unchanged.
+[Impact and reusable checks](IMPACT.md) explains the review commands. Add `--brief` to opt into [compact JSON](brief.schema.json). The default output schema remains unchanged.
 
 Use `modkit <command> --root <workspace>`. The root defaults to the current directory. Paths passed as arguments resolve against the root unless absolute. For asset and animation commands the optional profile may be a JSON file or a key in the project's `profiles`. A file takes precedence. Without an override, ModKit checks the project mapping for that asset and then the profile named `default`. The built-in checks apply when no profile matches.
 

@@ -152,6 +152,21 @@ func sample(p):
 
 func handle(op,p):
     match op:
+        "scenario_step":
+            if not fixture or not api.is_in_match() or api.is_online_mp():return {"error":"offline match required"}
+            if p.has("action"):
+                if not fixture.has_method("step"):return {"error":"adapter has no step method"}
+                var accepted=await fixture.step(api,p.action,p.get("params",{}))
+                if not is_same(accepted,true):
+                    var why=str(fixture.failure()).left(96) if fixture.has_method("failure") else ""
+                    return {"error":("adapter rejected "+str(p.action)+" "+why).strip_edges()}
+            for i in int(p.get("frames",0)):
+                await host.get_tree().physics_frame
+                if api.is_online_mp() or not api.is_in_match():return {"error":"match ended"}
+            var sample=fixture.evidence(api)
+            if not sample is Dictionary or JSON.stringify(sample).length()>16384:return {"error":"invalid evidence"}
+            return {"match":api.is_in_match(),"ok":is_same(sample.get("ok"),true),
+                "soldiers":api.get_soldiers().size(),"vehicles":api.get_vehicles().size(),"proof":sample}
         "status":return {"match":api.is_in_match(),"loaded":model!=null,"tracing":tracing,"soldiers":api.get_soldiers().size(),"vehicles":api.get_vehicles().size()}
         "unload","reset","stop":
             clear()
@@ -255,7 +270,21 @@ func serve(parent,config,status):
         await host.get_tree().process_frame
         var file="call-%d.json"%seq
         if not FileAccess.file_exists(folder.path_join(file)):continue
-        var req=api.load_json(file,{})
+        # A visible file can still fail to open briefly on Windows.
+        # Retry just the read. Never execute a request twice.
+        var req=null
+        for attempt in 4:
+            if attempt:await host.get_tree().process_frame
+            if api.is_online_mp():break
+            var handle=FileAccess.open(folder.path_join(file),FileAccess.READ)
+            if not handle:continue
+            var data=handle.get_as_text()
+            handle.close()
+            var parser=JSON.new()
+            if parser.parse(data)==OK and parser.data is Dictionary:
+                req=parser.data
+                break
+        if req==null:break
         if req.get("nonce")!=key or req.get("seq")!=seq or api.is_online_mp():break
         var answer=await handle(req.op,req.params)
         var r={"nonce":key,"seq":seq,"op":req.op,"online":api.is_online_mp(),"isolated":status.isolated,"data":answer}

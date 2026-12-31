@@ -1,6 +1,6 @@
 # Change impact and check reuse
 
-ModKit 0.8.0 keeps authoring rules in the project workspace. It uses the existing `modkit.json` contract and accepts existing review lists. No project conversion is required.
+ModKit keeps authoring rules in the project workspace. It uses the existing `modkit.json` contract and accepts existing review lists. No project conversion is required.
 
 ## Daily workflow
 

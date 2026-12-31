@@ -19,6 +19,33 @@ def fixture():
 
 
 class Live(unittest.TestCase):
+    @unittest.skipUnless(hasattr(live.subprocess, "STARTUPINFO"), "Windows launcher")
+    def test_driver_is_opt_in(self):
+        from unittest.mock import patch
+        with patch.object(live.subprocess, "Popen") as run:
+            live.launch(Path("preview"))
+            args = run.call_args.args[0]
+            self.assertEqual(args[args.index("--audio-driver")+1], "Dummy")
+            live.launch(Path("preview"), audio=True)
+            self.assertNotIn("--audio-driver", run.call_args.args[0])
+            self.assertNotIn("Dummy", run.call_args.args[0])
+
+    def test_exited_scenario_does_not_wait_or_prune(self):
+        from unittest.mock import Mock, patch
+        from modkit import scenario
+        with TemporaryDirectory() as d:
+            root=Path(d)
+            proc=Mock(returncode=1)
+            proc.poll.return_value=1
+            issues=[]
+            state={"expires":9999999999}
+            with patch.object(live,"send") as send:
+                scenario.close_session(root,root,state,root/"session.json",30,issues,proc)
+                send.assert_not_called()
+            self.assertLess(state["expires"],9999999999)
+            self.assertTrue(issues)
+            self.assertFalse((root/"ended.json").exists())
+
     def test_stats(self):
         r=perf.summarize(*fixture())
         self.assertEqual(r["summary"]["p95_ms"],1)

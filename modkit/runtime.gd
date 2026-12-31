@@ -466,7 +466,23 @@ func declarations(methods,properties,signals):
 func script_entries(scr):
     return declarations(scr.get_script_method_list(),scr.get_script_property_list(),scr.get_script_signal_list())
 
-func engine_inventory():
+func enum_entries(scr):
+    var enums={}
+    var constants=scr.get_script_constant_map()
+    for label in constants:
+        var values=constants[label]
+        if not values is Dictionary or values.is_empty() or values.size()>512:continue
+        var valid=true
+        for key in values:
+            if typeof(key) not in [TYPE_STRING,TYPE_STRING_NAME] or not str(key).is_valid_identifier() or typeof(values[key])!=TYPE_INT:
+                valid=false
+                break
+        if valid:enums[str(label)]=values
+    return enums
+
+func engine_inventory(resources):
+    var enums={"sdk":enum_entries(api.get_script())}
+    var missing=[]
     var sections = {"sdk":script_entries(api.get_script())}
     var bases = {}
     var game = api.get_game()
@@ -483,13 +499,29 @@ func engine_inventory():
         if not sections.has(key):
             sections[key] = script_entries(scr)
             bases[key] = str(node.get_class())
+            enums[key]=enum_entries(scr)
+    # Inspect class resources without instantiating or entering a match.
+    for path in resources:
+        var key="game/"+path
+        if sections.has(key):continue
+        var uri="res://"+path
+        if not ResourceLoader.exists(uri):
+            missing.append(path)
+            continue
+        var scr=load(uri)
+        if not scr is Script:
+            missing.append(path)
+            continue
+        sections[key]=script_entries(scr)
+        bases[key]=str(scr.get_instance_base_type())
+        enums[key]=enum_entries(scr)
     for cls in ["Camera3D","Node3D","Viewport","Input","InputEvent","InputEventMouseMotion","InputEventKey","Node"]:
         if ClassDB.class_exists(cls):
             var key = "godot/"+cls
             sections[key] = declarations(ClassDB.class_get_method_list(cls,true),ClassDB.class_get_property_list(cls,true),ClassDB.class_get_signal_list(cls,true))
             bases[key] = str(ClassDB.get_parent_class(cls))
     var sdk = api.get_se().get_script().get_script_constant_map()
-    return {"sections":sections,"bases":bases,"sdk":str(sdk.get("SE_VERSION","unknown")),
+    return {"sections":sections,"bases":bases,"enums":enums,"missing":missing,"sdk":str(sdk.get("SE_VERSION","unknown")),
         "api_version":str(api.get_script().get_script_constant_map().get("API_VERSION","unknown")),
         "in_match":api.is_in_match()}
 
@@ -513,7 +545,7 @@ func _start():
             get_tree().quit(0)
             return
         if config.get("inventory",false):
-            status["inventory"] = engine_inventory()
+            status["inventory"] = engine_inventory(config.get("resources",[]))
         for job in config.jobs:
             if api.is_online_mp():
                 status.online = true

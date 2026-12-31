@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.9.4
+
+- Render Blender previews through the image API so temporary directories containing literal braces or hash signs work.
+- Exercise those paths in the Blender integration tests.
+
+## 0.9.3
+
+- Combined offline scenario suites, changed-file selection, bounded waits and reusable movement probes.
+- Engine snapshot observations, project maps with caller evidence, single-case scenarios and offline replay from the 0.9 series.
+- Optional Blender workflow and infantry examples for custom projects.
+- [Matched comparison with standalone Python](results/WITHOUT.md). Previous version comparisons are historical data.
+
 ## 0.8.0
 - Dependency impact analysis, focused reviews, persistent successful GLB validation caching, brief CLI output and explicit task transcript metrics.
 - Matched task benchmark: see [results](results/TASK-0.8.md).

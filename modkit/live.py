@@ -28,6 +28,7 @@ def add_commands(sub):
                 p.add_argument("--game",type=Path)
                 p.add_argument("--mod",help="trusted local mod directory")
                 p.add_argument("--adapter",help="trusted single-player fixture with prepare and evidence")
+                p.add_argument("--audio", action="store_true", help="use system audio instead of the silent test driver")
                 p.add_argument("--idle",type=int,default=420)
                 p.add_argument("--refresh-pack",action="store_true")
                 p.set_defaults(expect=[],self_test=False)
@@ -73,12 +74,12 @@ def lock(out):
             msvcrt.locking(f.fileno(),msvcrt.LK_UNLCK,1)
 
 
-def launch(host):
+def launch(host, audio=False):
     startup = subprocess.STARTUPINFO()
     startup.dwFlags |= subprocess.STARTF_USESHOWWINDOW
     startup.wShowWindow = 0
     env = dict(os.environ,APPDATA=str(host),LOCALAPPDATA=str(host),USERPROFILE=str(host))
-    cmd = [str(host/godot.HOST[0]),"--audio-driver","Dummy","--log-file",str(host/"app.log"),
+    cmd = [str(host/godot.HOST[0]),*([] if audio else ["--audio-driver","Dummy"]),"--log-file",str(host/"app.log"),
            "--windowed","--minimized","--resolution","1280x720","--disable-vsync",
            "--quit-after","300000","--","--modkit-local-review"]
     return subprocess.Popen(cmd,cwd=host,env=env,stdin=subprocess.DEVNULL,
@@ -115,7 +116,7 @@ def wait(path,host,timeout,proc=None):
     return read(path)
 
 
-def start(root,args,out,state):
+def start(root,args,out,state,started=None):
     game = godot.install(root,args)
     mod = godot.trusted_mod(root,args)
     adapter = godot.resolve(root,args.adapter) if args.adapter else None
@@ -138,7 +139,8 @@ def start(root,args,out,state):
         if path.exists():
             shutil.copyfile(path,bridge/script)
     save(bridge/"request.json",dict(nonce=key,jobs=[],session=True,fixture=bool(adapter),idle=args.idle))
-    proc = launch(host)
+    proc = launch(host, audio=True) if getattr(args, "audio", False) else launch(host)
+    if started is not None:started.append(proc)
     st = dict(key=key,mod=mod[0],fixture=digest(bridge/"adapter.gd") if adapter else None,
               expires=time.time()+args.idle+args.timeout, idle=args.idle, seq=0, model=None)
     try:
@@ -171,12 +173,12 @@ def check_response(rep,key,seq,op):
     return rep["data"]
 
 
-def send(host,b,st,state,op,params,timeout):
+def send(host,b,st,state,op,params,timeout,proc=None):
     seq = st["seq"]+1
     st.update(seq=seq,expires=time.time()+st["idle"]+timeout)
     save(inside(b,"call-%d.json"%seq),dict(nonce=st["key"],seq=seq,op=op,params=params))
     save(state,st)
-    rep = wait(inside(b,"reply-%d.json"%seq),host,timeout)
+    rep = wait(inside(b,"reply-%d.json"%seq),host,timeout,proc)
     return check_response(rep,st["key"],seq,op)
 
 def cleanup(out,state,dry):

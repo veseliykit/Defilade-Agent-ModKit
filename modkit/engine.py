@@ -24,6 +24,7 @@ def add_commands(sub):
             p.add_argument("--game",type=Path)
             p.add_argument("--timeout",type=int,default=150)
             p.add_argument("--refresh-pack",action="store_true")
+            p.add_argument("--script",action="append",help="also reflect a trusted scripts/...gd game class (repeatable)")
             p.add_argument("--reuse",action="store_true",dest="reuse",
                            help="reuse current snapshot if SDK digests and game file stamps match")
             continue
@@ -36,12 +37,14 @@ def add_commands(sub):
             p.add_argument("query",nargs="?",default="")
         if mode in ("search","related","inspect"):
             p.add_argument("--scope",choices=SCOPE)
-            p.add_argument("--kind",choices=("method","signal","property","event"))
+            p.add_argument("--kind",choices=("method","signal","property","event","enum"))
         if mode=="diff":
             p.add_argument("--against",default="previous")
         if mode!="capabilities":
             p.add_argument("--limit",type=int,default=8)
             p.add_argument("--offset",type=int,default=0)
+    from . import knowledge
+    knowledge.add_commands(modes)
     compat = sub.add_parser("compatibility",help="review indexed GDScript against engine declarations")
     modes = compat.add_subparsers(dest="mode",required=True)
     for name in ("check","report"):
@@ -91,6 +94,12 @@ def snapshot_data(raw,metrics,header):
                 suffix += 1
                 key = base+"#"+str(suffix)
             rows[key] = entry
+    for owner, enums in raw.get("enums",{}).items():
+        need(owner in sections,"unexpected enum owner")
+        for name,values in enums.items():
+            need(name.isidentifier() and 0<len(values)<=512 and
+                 all(k.isidentifier() and type(v) is int for k,v in values.items()),"invalid enum")
+            rows[owner+".enum."+name]=["enum",name,[],compact(values),0,False]
     need("sdk.get_game" in rows and "sdk.get_camera" in rows,"incomplete SDK reflection")
     return dict(schema=SCHEMA,game=metrics["game"],godot=metrics["engine"],sdk=raw["sdk"],
                 api=raw["api_version"],bases=raw["bases"],members=rows)
@@ -157,9 +166,12 @@ def capture(root,args):
     host = godot.install(root,run)
     signature_id = host_signature(host)
     manifest = inside(root,STORE+"/host.json")
+    last=read(manifest) if manifest.is_file() else {}
+    run.script=sorted(set(getattr(args,"script",None) or last.get("scripts",[])))
+    need(len(run.script)<=64 and all(re.fullmatch(r"scripts/(?:[\w-]+/)*[\w-]+\.gd",p) for p in run.script),
+         "expected up to 64 trusted game script paths under scripts/")
     if args.reuse and not args.refresh_pack and not args.dry_run and manifest.is_file():
-        last = read(manifest)
-        if last.get("identity")==signature_id:
+        if last.get("identity")==signature_id and run.script==last.get("scripts",[]):
             key,data = fetch(root,"current")
             if last.get("snapshot")==key:
                 return result(dict(overview(key,data),reused=1,processed=1,
@@ -174,6 +186,10 @@ def capture(root,args):
     if not raw or signature_id!=host_signature(host):
         r["issues"].append(issue("engine.capture",status="inconclusive",action="Check SDK and retry"))
         return r
+    missing=set(run.script)-{p[5:] for p in raw["sections"] if p.startswith("game/")}
+    if missing:
+        r["issues"].extend(issue("engine.resource_missing",obj=p,status="inconclusive") for p in sorted(missing))
+        return r
     data = snapshot_data(raw,m,header)
     key,previous = store(root,data)
     r["metrics"] = dict(overview(key,data),previous=previous,processed=1,reused=0)
@@ -181,14 +197,14 @@ def capture(root,args):
         r["metrics"][k] = m[k]
     if not any(k.startswith("event.") for k in data["members"]):
         r["issues"].append(issue("engine.events",status="warning",observed="no SDK event catalogue"))
-    save(manifest,dict(snapshot=key,identity=signature_id,
+    save(manifest,dict(snapshot=key,identity=signature_id,scripts=run.script,
                        status="warning" if r["issues"] else "passed"))
     return r
 
 
 def signature(entry):
     kind,name,params,value,n,varargs = entry
-    if kind=="property":
+    if kind in ("property","enum"):
         return value
     args = [p+("?" if i>=len(params)-n else "") for i,p in enumerate(params)]
     if varargs:
@@ -359,6 +375,9 @@ def compatibility(root,args,key,data):
 def process(root,args):
     if args.family=="engine" and args.mode=="snapshot":
         return capture(root,args)
+    if args.mode in ("learn","explain"):
+        from . import knowledge
+        return knowledge.process(root,args)
     key,data = fetch(root,args.snapshot)
     if args.family=="compatibility":
         return compatibility(root,args,key,data)

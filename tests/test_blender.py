@@ -17,7 +17,7 @@ class Studio(unittest.TestCase):
     def setUp(self):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
-        self.root = Path(temp.name)/"scratch space"
+        self.root = Path(temp.name)/"scratch space # {literal}"
         shutil.copytree(HERE/"examples",self.root,ignore=shutil.ignore_patterns(".modkit"))
         self.cache = self.root/".modkit"
 

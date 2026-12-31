@@ -8,7 +8,7 @@ import re
 from .core import digest, inside, issue, linked, need, read, relative, result, save, state
 
 INDEX = ".modkit/intel.json"
-REV = 4
+REV = 5
 CODE = {".gd",".py",".gdshader",".js",".cjs",".mjs",".txt"}
 DATA = {".glb",".gltf",".blend",".bin",".json",".webp",".png",".jpg",".wav",".ogg",
         ".tres",".res",".tscn",".svg",".csv",".pck",".md",".toml",".cfg",".cmd",".ps1"}
@@ -112,6 +112,9 @@ def collect(f, signature):
                     return rec
                 rec["symbols"] = symbols(text, ext)
                 if ext in (".gd",".txt",".py"):
+                    if ext in (".gd",".txt"):
+                        from .architecture import facts
+                        rec["gd"]=facts(text,rec["symbols"])
                     text = LITERALS.sub(lambda m:"" if m[0].startswith("#") else m[0],text)
                 refs = set()
                 for s in STRING.findall(text):
@@ -243,6 +246,8 @@ def build_index(root, source=None, full=False, validate=False, dry=False, trust_
         records[n] = info
     need(records, "no supported files found")
     edges, components = graph(source,records,root)
+    from .architecture import links
+    calls = links(records, edges)
     diff = dict(added=sorted(records.keys()-previous.keys()), removed=sorted(previous.keys()-records.keys()),
                 modified=sorted(n for n,v in records.items() if n in previous and previous[n]["sha"]!=v["sha"]))
     delta = set(sum(diff.values(),[]))
@@ -277,7 +282,7 @@ def build_index(root, source=None, full=False, validate=False, dry=False, trust_
         checks[n] = check
         problems.extend(check["issues"])
     db = dict(schema=REV,source=str(source),at=now(),files=records,edges=edges,changes=diff,
-              components=components,checks=checks)
+              components=components,checks=checks,calls=calls)
     if not dry:
         save(target,db)
     syms = [s for rec in records.values() for s in rec["symbols"]]

@@ -1,0 +1,43 @@
+{
+  "encoding": "o200k_base",
+  "python": "3.13.13",
+  "answer": {
+    "nodes": 3,
+    "materials": 3,
+    "triangles": 36,
+    "vertices": 72,
+    "primitives": 3
+  },
+  "runs": {
+    "without": {
+      "ms": [
+        74.34,
+        70.43,
+        74.04,
+        75.72,
+        74.43,
+        74.44
+      ],
+      "stdout": "{\"vertices\": 72, \"triangles\": 36, \"primitives\": 3, \"materials\": 3, \"nodes\": 3}",
+      "median_ms": 74.39,
+      "command": "python -B inspect_fixture.py",
+      "first_tokens": 201,
+      "repeat_tokens": 39
+    },
+    "with": {
+      "ms": [
+        200.03,
+        197.45,
+        216.96,
+        216.89,
+        235.19,
+        225.27
+      ],
+      "stdout": "{\"exit\":0,\"metrics\":{\"clips\":0,\"images\":0,\"materials\":3,\"nodes\":3,\"period_m\":null,\"primitives\":3,\"targets\":0,\"triangles\":36,\"vertices\":72},\"status\":\"passed\"}",
+      "median_ms": 216.93,
+      "command": "python -B -m modkit asset inspect static.glb --root examples --brief --no-measure",
+      "first_tokens": 72,
+      "repeat_tokens": 72
+    }
+  }
+}

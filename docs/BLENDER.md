@@ -77,3 +77,11 @@ Rigid edits exclude constrained objects, existing object animation, non-object p
 Each job uses a private .modkit/blender directory keyed by input paths, content hashes, effective settings, tool metadata and relevant implementation versions. Each successful job has receipt.json and its generated files. The cache rechecks output hashes and reruns damaged jobs. Blend inputs always run because external dependencies can change. Failed jobs and GLB checks with an unavailable validator do not qualify for reuse. After upgrading add-ons or changing render drivers, use --fresh. Avoid concurrent writers in one workspace.
 
 A batch normally uses one Blender process. Motion, mount or geometry validation of an exported GLB can launch an additional worker to evaluate the exported asset independently. The launch count includes those processes. The standard counters include time, cache reuse, stdout size and local token counts when available. Worker time on a prior successful scene is reported separately for cache hits. See [production measurements](../results/BLENDER-0.3.md).
+
+## Optional Codex skill
+
+Run `python -m modkit.install_blender_skill` from the package environment or checkout. This copies [Blender game art](../modkit/skills/blender-game-art/SKILL.md) into the current Codex skills directory. It preserves any differing local copy. Invoke `$blender-game-art` for authored modeling, retopology, materials, rigging and GLB checks. The bundled Blender script reports evaluated topology and source weights. The standard CLI remains independent of Codex.
+
+## Skinned infantry
+
+See [infantry proportions, budgets and one-pass variant export](INFANTRY.md).

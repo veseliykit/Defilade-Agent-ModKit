@@ -284,8 +284,11 @@ def render(scene,j,out,box,frames,prefix):
             cam.data.ortho_scale = max(width,extent*.05)*1.12
             scene.camera = cam
             path = out/(prefix+view+"_"+str(frame)+".png")
-            scene.render.filepath = str(path)
-            require("FINISHED" in bpy.ops.render.render(write_still=True),"preview failed")
+            # render.filepath interprets braces and # in literal parent paths.
+            # Save the finished frame to the precise path through the image API.
+            scene.render.filepath = "//preview.png"
+            require("FINISHED" in bpy.ops.render.render(write_still=False),"preview failed")
+            bpy.data.images["Render Result"].save_render(filepath=str(path), scene=scene)
             files.append(path)
     return files
 

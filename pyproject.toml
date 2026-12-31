@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "defilade-agent-modkit"
-version = "0.8.0"
+version = "0.9.4"
 description = "Performance profiling, static optimization, engine API indexing, Godot and Blender automation and local checks for articulated assets, recordings and DefiladeSE release archives"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -17,4 +17,4 @@ modkit = "modkit.cli:main"
 packages = ["modkit"]
 
 [tool.setuptools.package-data]
-modkit = ["*.gd"]
+modkit = ["*.gd", "skills/*/SKILL.md", "skills/*/agents/*.yaml", "skills/*/scripts/*.py"]

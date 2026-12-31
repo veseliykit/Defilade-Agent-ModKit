@@ -39,7 +39,7 @@ def parse(argv):
     args, rest = common.parse_known_args(argv)
     parser = Parser(prog="modkit", description="Offline mod preflight. Global options: --brief, --root, --json, --dry-run, --report, --measure, --measure-tokens, --no-measure, --task")
     sub = parser.add_subparsers(dest="family", required=True)
-    for group, ops in (("project", ["init","inspect","impact","validate"]), ("asset", ["inspect","validate","prepare"]),
+    for group, ops in (("project", ["init","inspect","impact","validate","map"]), ("asset", ["inspect","validate","prepare"]),
                        ("animation", ["inspect","validate"]), ("voice", ["check","prepare","build"])):
         group_parser = sub.add_parser(group).add_subparsers(dest="mode", required=True)
         for op in ops:
@@ -48,6 +48,11 @@ def parse(argv):
                 p.add_argument("file", type=Path)
                 if group in ("asset","animation"):
                     p.add_argument("--profile", help="JSON file or project profile name")
+            elif op == "map":
+                p.add_argument("query")
+                p.add_argument("--limit",type=int,default=5)
+                p.add_argument("--offset",type=int,default=0)
+                p.add_argument("--depth",type=int,default=1)
             elif op == "impact":
                 p.add_argument("--file",type=Path,help="preview consumers of a payload or source file")
             elif op == "init":
@@ -87,6 +92,8 @@ def parse(argv):
     godot.add_commands(sub)
     from . import engine
     engine.add_commands(sub)
+    from . import scenario
+    scenario.add_commands(sub)
     from . import live
     live.add_commands(sub)
     from . import optimize
@@ -114,6 +121,9 @@ def execute(args):
     family = args.family
     root = args.root.absolute()
     out = inside(root, ".modkit")
+    if family=="scenario":
+        from . import scenario
+        return scenario.process(root,args)
     if family=="review":
         from .review import process
         return process(root,args)
@@ -152,6 +162,9 @@ def execute(args):
         return init(root, args.mod, args.dry_run)
     if family == "verify":
         return verify(root)
+    if family=="project" and args.mode=="map":
+        from .architecture import select
+        return select(root,args)
     if family=="project" and args.mode=="impact":
         return project(root,"impact",focus=args.file)
     if family in ("project", "build"):

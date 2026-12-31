@@ -4,6 +4,10 @@ Use the installed `modkit` command or the checkout's `modkit.cmd` launcher. Comm
 
 ## Session discipline
 
+Use `session start --audio` for interactive play or `scenario run --audio` to test the system playback driver. Without this flag both remain silent (Dummy). A playing stream alone does not establish audibility.
+
+For repeated offline scenarios prefer [a project adapter and a suite](docs/TOOLKIT-0.9.3.md). Extend the kit only when a missing reusable capability has a concrete consumer. Keep mod-specific behaviour in the project.
+
 For planned edits use `modkit project impact --file PATH --root $root --brief` or append `--focus PATH` to a review containing a project check. After edits use `review run` directly to reuse successful checks. Read `project impact` before advancing a baseline if the full change graph is needed. Use `review plan` only when the forecast would affect a decision. A final build still performs full validation. See [impact and reuse](docs/IMPACT.md).
 
 When the project defines a recurring set of checks, use `modkit review run review.json --root $root --brief` and request individual results with `modkit review show KEY --root $root`. The review saves its full report automatically. Check the latest run status before recalling evidence. Keep project-specific rules in the authoring workspace. See [review commands](docs/REVIEW.md).

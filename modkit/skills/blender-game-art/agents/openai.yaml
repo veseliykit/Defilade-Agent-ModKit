@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Game Art"
+  short_description: "Model, rig and audit Blender assets for Godot and ModKit"
+  default_prompt: "Use $blender-game-art to refine a game asset and check its export against the original."
