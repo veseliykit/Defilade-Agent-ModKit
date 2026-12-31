@@ -52,14 +52,14 @@ python -B -m modkit project map table.glb --root $root --brief
 
 ## With and without ModKit
 
-One small test asked both workflows to report the same five geometry counts from the bundled GLB. Both returned the same answer.
+We checked GLB geometry, a ten-copy rendering budget, WAV duration, a missing package file and a truncated GLB. All 60 invocations matched the requested answers and exit codes.
 
-| Workflow | First task, visible tokens | Repeat, visible tokens | Median command time |
-| --- | ---: | ---: | ---: |
-| Standalone Python | 201 | 39 | 74.39 ms |
-| ModKit CLI | 72 | 72 | 216.93 ms |
+| Five independent tasks | First use, visible tokens | Reuse, visible tokens |
+| --- | ---: | ---: |
+| Standalone Python | 712 | 135 |
+| ModKit CLI | 552 | 552 |
 
-The first standalone task includes writing a small inspector. Using the existing CLI saved 129 visible tokens (64.2%) on that step. Reusing the standalone script took fewer tokens and ran faster. These figures measure the commands, new script text and output for this fixture. They cannot establish total model usage, cost, game FPS or savings on other projects. [Reproduce the comparison](results/WITHOUT.md).
+The CLI saved 160 visible tokens (22.5%) when the comparison included writing each script. Saved scripts used fewer tokens and ran faster on every repeat. ModKit also reported broken references when a model was missing. These numbers cover commands, output and first-use script text. They do not measure total agent billing, development time or game FPS. [See the five tasks, timing samples and limitations](results/COMPARISON.md).
 
 ### What a check catches
 
